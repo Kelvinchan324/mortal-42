@@ -1,0 +1,48 @@
+{
+  "class": "Artificer",
+  "concept": "Created for war, learning to be human by his own choice. Cannot understand emotions; logic is his armour.",
+  "face": {
+    "maskHasBlueEye": false,
+    "maskOff": "Part human-alike, darker warm tan, male, kind innocent blank, both eyes blue, no hair, no ears, no mouth; rest fully robotic",
+    "maskUsuallyWorn": true
+  },
+  "fullName": "Mechanized Offensive Reconnaissance Tactics and Assault Logistics, Unit 42",
+  "homebrew": {
+    "overthinkShortCircuit": {
+      "limit": "Proficiency bonus times per long rest",
+      "needsDmApproval": true,
+      "onFail": "Speed 0, no reactions, sparks, phrase loop; repeat save each turn to reboot",
+      "save": "Wisdom, DC set by DM (e.g. 12)",
+      "trigger": "Contradictory emotions, paradox, kind lies, trying to understand why someone left"
+    }
+  },
+  "name": "M.O.R.T.A.L.-42",
+  "palette": {
+    "accentOnly": [
+      "blue real eye(s)",
+      "blue heart core"
+    ],
+    "primary": [
+      "black",
+      "red"
+    ]
+  },
+  "race": "Warforged",
+  "shortCircuitPhrase": "deta deta nein",
+  "status": {
+    "appDirection": "open, see docs/app-ideas.md",
+    "designSettled": "2026-12-29"
+  },
+  "storyChapters": [
+    "Forge",
+    "War",
+    "Wandering",
+    "Party"
+  ],
+  "subclass": "Artillerist",
+  "weapons": {
+    "handCannon": "Hand transforms into cannon; heart cable must connect before firing; blue emotional energy, no ammo",
+    "longGun": "Cyberpunk long rifle, matte black, red circuits, blue charge rail, holographic sight, no pepperbox",
+    "unit13": "Small mechanical cat Eldritch Cannon, no head/ears/face, cannon is the head, cable tail, small faded 13 on flank"
+  }
+}
