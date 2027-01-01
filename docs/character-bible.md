@@ -192,11 +192,13 @@ It was during those solitary wandering days, crossing a bright sunlit golden pla
 
 ### Chapter 4 — The First Friend
 
-<img src="../animations/cutscenes/04-the-first-friend.webp" alt="Chapter 4 — The First Friend" width="820">
+<img src="../animations/cutscenes/04a-days-with-first-friend.webp" alt="Chapter 4 — Days With His First Friend" width="820">
 
 Because the blind teacher had taught him to look past threat assessments, 42 eventually dared to let someone walk beside him.
 
 She became his **first real friend** — and over quiet miles, shared fires, and unspoken evenings, something achingly **close to a lover**. She did not treat his silence as coldness or his black-and-red frame as a weapon. When his glowing blue eyes lingered too long on ordinary things, she stayed patient; when the borrowed memories inside his chest confused him, she anchored him in the present. For a brief season, 42 wondered if he was finally done being alone — and if the phantom warmth inside his blue core had finally become his own.
+
+<img src="../animations/cutscenes/04-the-first-friend.webp" alt="Chapter 4 — The First Friend Vanishes" width="820">
 
 Then, **because of him**, she was gone.
 
