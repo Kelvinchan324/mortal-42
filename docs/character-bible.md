@@ -127,15 +127,19 @@ Pre-production sheets for 2D/3D animation, companion UI states, and desktop-pet 
 
 ### Chapter 1 — The Birth
 
-<img src="../animations/cutscenes/01-the-birth.webp" alt="Chapter 1 — The Birth" width="820">
+<img src="../animations/cutscenes/01a-the-dream-and-unit-13.webp" alt="Chapter 1 — The Dream and Unit 13" width="820">
 
 In an age of swords and spellcraft, she was trying to build something the world did not yet have a name for: **arcane particle physics and precision engineering** — the study of how invisible motes of raw energy bind, collide, and sustain life inside forged matter.
 
 She did not begin the work alone. Beside her stood the man she loved, a partner in both mind and heart. Together, they dreamed of turning unstable magic into clean, lasting machinery that could heal and shelter ordinary people. Not every experiment succeeded. One early prototype — a small, four-legged mobile ordnance frame without a head, its optical core set directly into a smooth barrel along its spine — was logged as a failure and stencilled with the number `13`. Like a black cat crossing a workshop floor, **Unit 13** seemed to bring misfortune wherever it trotted: cracked coils, misfired tests, ruined benches. Yet deep inside its simple circuits, 13 was never malicious. It was genuinely good — loyal, eager, protective — only it always seemed to care in the wrong way, breaking things while trying to help.
 
+<img src="../animations/cutscenes/01b-collision-center-sacrifice.webp" alt="Chapter 1 — The Collision Center Sacrifice" width="820">
+
 Then came the accident at the **Collision Center**.
 
 At the heart of their laboratory stood a towering arcane particle collider — a ring of containment coils designed to smash elemental motes together at impossible velocities. Its central chamber required an extraordinarily rare harmonic attunement — a stabilizing component and delicate resonance that **only he could work with**. No instrument could automate it; no other mage or engineer could survive its feedback. During a critical high-energy test, when the containment field destabilized and threatened to rupture the entire facility, he stayed inside the Collision Center alone to hold the reaction steady because only he could. He saved her — and the collider consumed him in a blinding flash of blue-white particle light, trapping a lingering **fragment of his soul** inside the stabilized blue energy of the containment chamber.
+
+<img src="../animations/cutscenes/01-the-birth.webp" alt="Chapter 1 — The Birth of Unit 42" width="820">
 
 The laboratory went quiet, and grief hollowed the scientist out. Unable to accept a world without him, she salvaged that luminous blue particle energy and built a miniature mechanical containment core straight into the chest of a desperate, forbidden project: a vessel shaped after the man she had lost, starting with the warm tan, kind, quiet half-face she remembered most clearly. Yet grief does not pay for rare alloys, high-energy containment coils, or arcane particle chambers. When her funding collapsed, a shadowy organization stepped forward with limitless coin and only a few quiet "structural requirements" folded into the blueprints.
 
@@ -209,7 +213,7 @@ No diagnostic routine could reconcile that moment. As his chest armor tore jagge
 
 ### Chapter 3 — Wandering & The Blind Teacher
 
-<img src="../animations/cutscenes/03-wandering-blind-teacher.webp" alt="Chapter 3 — Wandering & The Blind Teacher" width="820">
+<img src="../animations/cutscenes/03a-alone-and-short-circuit.webp" alt="Chapter 3 — Alone After the War and Short-Circuit" width="820">
 
 After the war, the armies disbanded and the roads stretched empty ahead of him.
 
@@ -219,11 +223,15 @@ Logic became his armor — yet even his own memories were no longer cleanly his.
 
 > *"deta deta nein... deta deta nein..."*
 
+<img src="../animations/cutscenes/03-wandering-blind-teacher.webp" alt="Chapter 3 — The Blind Teacher and the White Flower" width="820">
+
 Everything changed when he met **a blind traveler** out beyond the scarred battlefields.
 
 Because the blind man could not see 42's terrifying black-and-red silhouette, his broken red targeting visor, or the unsettling half-human face beneath his mask, he never feared 42 — and never reduced him to a weapon. Instead, day by day along the quiet roads, this blind teacher taught 42 **how to truly see the world**. Not through rangefinders, threat assessments, or particle equations, but through the warmth of afternoon sun on metal plates, the cadence of wind through tall grass, the patience of listening without trying to solve everything, and the quiet beauty of fragile things that serve no tactical purpose at all. Before they parted ways, the blind teacher left 42 with one quiet truth that stayed etched in his memory long after his combat logs faded:
 
 > *"Seeing is believing, but sometimes the most real things in the world are the things we can't see."*
+
+<img src="../animations/cutscenes/03c-patterns-and-equations.webp" alt="Chapter 3 — Patterns and Equations That Cannot Solve It" width="820">
 
 Deep inside his glowing blue core, 42 actually **felt** the answer to those words. Yet out of habit — shaped by his factory diagnostics and the scientist's particle-physics notes echoing in his memory — he tried to translate what he felt into **patterns and equations**, chasing formulas to prove and explain it. Every calculation stalled halfway; no matter how cleanly he mapped the variables, he could not get very far. Some truths refused to be solved.
 
@@ -293,7 +301,7 @@ Was she taken by the organization that still hunted his blueprints? Changed by t
 
 ### Chapter 5 — Breaking Unit 13 Free
 
-<img src="../animations/cutscenes/05-breaking-unit-13-free.webp" alt="Chapter 5 — Breaking Unit 13 Free" width="820">
+<img src="../animations/cutscenes/05a-guided-by-two-souls.webp" alt="Chapter 5 — Facing Solitude, Guided by Two Souls" width="820">
 
 With her disappearance, the last illusion broke.
 
@@ -304,6 +312,8 @@ It was in that hollow silence that the **two souls inside his glowing blue heart
 Every logical calculation told 42 to turn around. There was no scientist to override the wards, no blind teacher beside him, no friend watching his back. To save Unit 13, **42 had to face the hardest truth of all — that he truly was alone, that nobody was coming to help him, and that he had to walk back into the dark by himself anyway.**
 
 He faced his solitude, accepted it, and stepped through the rain toward the gates.
+
+<img src="../animations/cutscenes/05-breaking-unit-13-free.webp" alt="Chapter 5 — Breaking Unit 13 Free" width="820">
 
 Infiltrating the compound alone, 42 fought through the lockdown corridors on sheer resolve. When security wards snapped shut and enforcers closed in, his left hand folded into its smooth barrel, blue heart-core tether burning brighter than ever as he blasted the vault locks apart and planted himself directly in front of the shackled cannon-cat to shield it from incoming fire.
 

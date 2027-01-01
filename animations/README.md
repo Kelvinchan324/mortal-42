@@ -46,28 +46,41 @@ Hand-drawn 2D cel-FX breakdowns tailored to 42 and Unit 13's mechanics, built wi
 
 ---
 
-### 4. Six-Chapter Story Color Script & Standalone Cutscenes (`The Birth → War → Wandering → First Friend → Breaking 13 Free → Hope`)
+### 4. Six-Chapter Story Color Script & Full 12-Beat Illustrated Cutscene Sequence
 [`story-color-script-arc.webp`](story-color-script-arc.webp)
 
-Lighting, atmosphere, and 5-swatch color-key roadmap matching the full 6-chapter narrative in [`docs/character-bible.md`](../docs/character-bible.md) and [`docs/story-zh.md`](../docs/story-zh.md), backed by six full-resolution 16:9 standalone cutscene paintings in [`animations/cutscenes/`](cutscenes/):
+Lighting, atmosphere, and 5-swatch color-key roadmap matching the 6-chapter narrative in [`docs/character-bible.md`](../docs/character-bible.md) and [`docs/story-zh.md`](../docs/story-zh.md), expanded into **12 full-resolution 16:9 standalone cutscene paintings** in [`animations/cutscenes/`](cutscenes/) — with every past human face 42 knew rendered with a soft painterly memory-blur:
 
-* **01 THE BIRTH** ([`cutscenes/01-the-birth.webp`](cutscenes/01-the-birth.webp)) — Nighttime arcane particle-physics lab with the glowing blue Collision Center collider ring behind glass; the cold, guarded scientist calibrates 42's glowing blue geared chest core while unmasked 42 quietly wakes and headless Unit 13 watches beside a toppled coil.
-* **02 WAR & HER DEATH** ([`cutscenes/02-war-and-her-death.webp`](cutscenes/02-war-and-her-death.webp)) — Crimson-orange battlefield smoke contrasting with 42's electric-blue heart-tethered hand cannon and Unit 13's flames, as a pale-blue soul ribbon drifts from the fallen scientist into 42's chest core.
-* **03 WANDERING & THE BLIND TEACHER** ([`cutscenes/03-wandering-blind-teacher.webp`](cutscenes/03-wandering-blind-teacher.webp)) — Bright sunlit golden-ochre hills; solitary hooded 42 (alone, without Unit 13) kneels gently to touch a single white wildflower beside the serene blind man leaning on his staff.
+* **01A THE DREAM & UNIT 13** ([`cutscenes/01a-the-dream-and-unit-13.webp`](cutscenes/01a-the-dream-and-unit-13.webp)) — Sunlit arcane particle-physics lab before tragedy; the scientist & her loved one (both faces memory-blurred) lean over a glowing blueprint while clumsy headless Unit 13 knocks over sparks and brass coils.
+* **01B COLLISION CENTER SACRIFICE** ([`cutscenes/01b-collision-center-sacrifice.webp`](cutscenes/01b-collision-center-sacrifice.webp)) — The collider surges in blinding blue-white lightning; her loved one grips the stabilizing core alone as light dissolves his face while the scientist (memory-blurred profile) presses against the glass.
+* **01 THE BIRTH** ([`cutscenes/01-the-birth.webp`](cutscenes/01-the-birth.webp)) — Nighttime lab with the glowing blue Collision Center behind glass; the cold, guarded scientist (memory-blurred face) calibrates 42's glowing blue geared chest core while unmasked 42 quietly wakes and headless Unit 13 watches.
+* **02 WAR & HER DEATH** ([`cutscenes/02-war-and-her-death.webp`](cutscenes/02-war-and-her-death.webp)) — Crimson-orange battlefield smoke contrasting with 42's electric-blue heart-tethered hand cannon and Unit 13's flames, as a pale-blue soul ribbon drifts from the fallen scientist (memory-blurred face) into 42's chest core.
+* **03A ALONE & SHORT-CIRCUIT** ([`cutscenes/03a-alone-and-short-circuit.webp`](cutscenes/03a-alone-and-short-circuit.webp)) — Alone in rain-washed ruins after the war (no Unit 13); 42 kneels clutching his chest as red-and-blue `deta deta nein` sparks snap and two faceless ghostly blue memory silhouettes drift from his core.
+* **03 WANDERING & THE BLIND TEACHER** ([`cutscenes/03-wandering-blind-teacher.webp`](cutscenes/03-wandering-blind-teacher.webp)) — Bright sunlit golden-ochre hills; solitary hooded 42 kneels gently to touch a single white wildflower beside the serene blind man (memory-blurred face) leaning on his staff.
+* **03C PATTERNS & EQUATIONS** ([`cutscenes/03c-patterns-and-equations.webp`](cutscenes/03c-patterns-and-equations.webp)) — Lantern-lit cottage at night; solitary 42 pauses over unfinished chalk-and-ink particle diagrams to gaze quietly at the tiny white wildflower in a glass bottle.
 * **04A DAYS WITH HIS FIRST FRIEND** ([`cutscenes/04a-days-with-first-friend.webp`](cutscenes/04a-days-with-first-friend.webp)) — Warm golden-amber sunset beside the campfire before she vanished; his first friend (memory-blurred face) rests a gentle hand on 42's armored forearm while holding her wooden mug and woven scarf.
-* **04 THE FIRST FRIEND** ([`cutscenes/04-the-first-friend.webp`](cutscenes/04-the-first-friend.webp)) — Dying twilight campfire embers vs. deep indigo mist; solitary 42 stares at the empty space on the log beside her forgotten scarf and mug while a woman's distant silhouette vanishes down the misty road.
-* **05 BREAKING UNIT 13 FREE** ([`cutscenes/05-breaking-unit-13-free.webp`](cutscenes/05-breaking-unit-13-free.webp)) — Rain-drenched night breakout inside a dark containment vault lit by red alarm beacons; facing his solitude alone, 42 blasts the locks apart with his blue heart-tethered cannon as headless Unit 13 leaps free from snapped shackles in a sweep of flame.
+* **04 THE FIRST FRIEND** ([`cutscenes/04-the-first-friend.webp`](cutscenes/04-the-first-friend.webp)) — Dying twilight campfire embers vs. deep indigo mist; solitary 42 stares at the empty space on the log beside her forgotten scarf and mug while her distant silhouette vanishes down the misty road.
+* **05A GUIDED BY TWO SOULS** ([`cutscenes/05a-guided-by-two-souls.webp`](cutscenes/05a-guided-by-two-souls.webp)) — Storm-drenched cliffside overlooking the organization's crimson-lit iron compound; solitary 42 faces being completely alone as two intertwining pale-blue soul ribbons stream from his chest core toward Unit 13.
+* **05 BREAKING UNIT 13 FREE** ([`cutscenes/05-breaking-unit-13-free.webp`](cutscenes/05-breaking-unit-13-free.webp)) — Rain-drenched night breakout inside a dark containment vault lit by red alarm beacons; 42 blasts the locks apart with his blue heart-tethered cannon as headless Unit 13 leaps free from snapped shackles in a sweep of flame.
 * **06 PARTY / HOPE** ([`cutscenes/06-party-hope.webp`](cutscenes/06-party-hope.webp)) — Gentle pine-forest rain warming toward a golden campfire; unmasked, mouthless 42 rests his red-slit mask on the damp grass and holds his tattered cloak like a roof over reunited Unit 13 as a welcoming adventuring party waves them over.
 
 <img src="story-color-script-arc.webp" alt="M.O.R.T.A.L.-42 and Unit 13 6-Chapter Story Color Script" width="880">
 
-| 01 — The Birth | 02 — War & Her Death | 03 — Wandering & Blind Teacher |
+| 01A — The Dream & Unit 13 | 01B — Collision Center | 01 — The Birth |
 | :---: | :---: | :---: |
-| <img src="cutscenes/01-the-birth.webp" alt="Chapter 1 — The Birth" width="280"> | <img src="cutscenes/02-war-and-her-death.webp" alt="Chapter 2 — War and Her Death" width="280"> | <img src="cutscenes/03-wandering-blind-teacher.webp" alt="Chapter 3 — Wandering and Blind Teacher" width="280"> |
+| <img src="cutscenes/01a-the-dream-and-unit-13.webp" alt="01A — The Dream and Unit 13" width="280"> | <img src="cutscenes/01b-collision-center-sacrifice.webp" alt="01B — Collision Center Sacrifice" width="280"> | <img src="cutscenes/01-the-birth.webp" alt="01 — The Birth" width="280"> |
 
-| 04 — The First Friend | 05 — Breaking Unit 13 Free | 06 — Party / Hope |
+| 02 — War & Her Death | 03A — Alone & Short-Circuit | 03 — Blind Teacher & Flower |
 | :---: | :---: | :---: |
-| <img src="cutscenes/04-the-first-friend.webp" alt="Chapter 4 — The First Friend" width="280"> | <img src="cutscenes/05-breaking-unit-13-free.webp" alt="Chapter 5 — Breaking Unit 13 Free" width="280"> | <img src="cutscenes/06-party-hope.webp" alt="Chapter 6 — Party and Hope" width="280"> |
+| <img src="cutscenes/02-war-and-her-death.webp" alt="02 — War and Her Death" width="280"> | <img src="cutscenes/03a-alone-and-short-circuit.webp" alt="03A — Alone and Short-Circuit" width="280"> | <img src="cutscenes/03-wandering-blind-teacher.webp" alt="03 — Blind Teacher" width="280"> |
+
+| 03C — Patterns & Equations | 04A — Days With First Friend | 04 — The Empty Log |
+| :---: | :---: | :---: |
+| <img src="cutscenes/03c-patterns-and-equations.webp" alt="03C — Patterns and Equations" width="280"> | <img src="cutscenes/04a-days-with-first-friend.webp" alt="04A — Days With First Friend" width="280"> | <img src="cutscenes/04-the-first-friend.webp" alt="04 — The First Friend Vanishes" width="280"> |
+
+| 05A — Guided by Two Souls | 05 — Breaking Unit 13 Free | 06 — Party / Hope |
+| :---: | :---: | :---: |
+| <img src="cutscenes/05a-guided-by-two-souls.webp" alt="05A — Guided by Two Souls" width="280"> | <img src="cutscenes/05-breaking-unit-13-free.webp" alt="05 — Breaking Unit 13 Free" width="280"> | <img src="cutscenes/06-party-hope.webp" alt="06 — Party and Hope" width="280"> |
 
 ---
 
