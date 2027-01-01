@@ -20,7 +20,7 @@ When the war ends and the organization moves to lock down and scrap leftover ass
 
 Free from the war, 42 and Unit 13 wander the outside world. The dual soul-fragments in 42's glowing blue core bleed phantom memories and conflicting emotions into his mind — blurring what belongs to *them* and what belongs to *42* — while grief and paradoxes trigger his short-circuit (`deta deta nein`). Along the road, he meets **a blind man** who cannot see 42's frightening combat chassis or unfinished face, and who teaches 42 how to truly *see* the world for himself — leaving him with the words he still carries (*"Seeing is believing, but sometimes the most real things in the world are the things we can't see."*). Deep down 42 actually feels the answer, yet tries to explain it through patterns and equations and cannot get far — leading him to kneel and keep a small white flower without a formula for why.
 
-## Chapter 5 — The First Friend (Gone, Not Dead)
+## Chapter 5 — The First Friend
 
 Opening himself to the world, 42 makes his **first real friend** — a woman who grows **close to a lover**. Yet **because of him**, she is lost forever. Unlike the scientist, she does **not** die; she simply vanishes beyond his reach, and **42 never learns why she left or what she had become** — an unanswered wound that no pattern or equation can solve.
 

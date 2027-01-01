@@ -26,7 +26,7 @@
    - [Chapter 2 — War & The Death of the Scientist](#chapter-2--war--the-death-of-the-scientist)
    - [Chapter 3 — Breaking Unit 13 Free](#chapter-3--breaking-unit-13-free)
    - [Chapter 4 — Wandering & The Blind Teacher](#chapter-4--wandering--the-blind-teacher)
-   - [Chapter 5 — The First Friend (Gone, Not Dead)](#chapter-5--the-first-friend-gone-not-dead)
+   - [Chapter 5 — The First Friend](#chapter-5--the-first-friend)
    - [Chapter 6 — Party / Hope](#chapter-6--party--hope)
    - [背景故事（繁體中文版）](#背景故事繁體中文版)
    - [Open Mysteries & Campaign Hooks](#open-mysteries--campaign-hooks)
@@ -200,7 +200,7 @@ It was during those wandering days, crossing a bright sunlit golden plain, that 
 
 ---
 
-### Chapter 5 — The First Friend (Gone, Not Dead)
+### Chapter 5 — The First Friend
 
 Because the blind teacher had taught him to look past threat assessments, 42 eventually dared to let someone walk beside him.
 
@@ -304,7 +304,7 @@ She tried to become a machine so grief could never reach her again. He chose to 
 
 就在那些流浪的日子裡，走過一片陽光明媚的金色原野時，42 停下腳步，緩緩單膝跪在一朵孤單盛開在草叢間的白色小花旁。遇見失明老師之前，他的面罩只會將其過濾為地形雜訊。這一次，他用燻黑的鋼鐵手指極其輕柔地捏住纖細的花莖，一旁的 13 號機也微微仰起砲管好奇張望——他收起了那朵花，平生第一次接受，自己不需要為此寫出任何一條方程式。
 
-#### 第五章 — 第一位摯友（離去，而非死去）
+#### 第五章 — 第一位摯友
 
 正因失明旅人為他打開了觀看世界的方式，42 終於鼓起勇氣，讓另一個人走進自己的身邊。
 
