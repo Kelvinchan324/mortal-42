@@ -42,6 +42,22 @@
 
 ---
 
+## Animation & 2D VFX Production Pack
+
+Pre-production sheets built for upcoming 2D/3D animations, the emotion-learning companion UI, and desktop-pet loops — styled after *The Legend of Vox Machina* (Titmouse Animation), with full artist & FX reference citations documented in [`animations/README.md`](animations/README.md).
+
+| Expressions & Mask Release | 42 & Unit 13 Animation Key Poses |
+| :---: | :---: |
+| <img src="animations/42-expressions-and-mask-sheet.webp" alt="M.O.R.T.A.L.-42 expressions and mask release sheet" height="250"> | <img src="animations/42-13-action-key-poses.webp" alt="M.O.R.T.A.L.-42 and Unit 13 action key poses" height="250"> |
+| *4-step mask release + 6 eye-only emotion states (strictly no mouth)* | *Idle, cloak stride, protector stance, repairing 13, white flower & short-circuit* |
+
+| 2D VFX & Effects Sheet | 4-Chapter Story Color Script |
+| :---: | :---: |
+| <img src="animations/42-13-vfx-effects-sheet.webp" alt="M.O.R.T.A.L.-42 and Unit 13 2D VFX sheet" height="250"> | <img src="animations/story-color-script-arc.webp" alt="Four-chapter story color script" height="250"> |
+| *Heart tether, muzzle flash, Unit 13 modes & short-circuit sparks* | *Lighting & color-key arc: Forge → War → Wandering → Party / Hope* |
+
+---
+
 ## What This Repository Holds
 
 The creative and engineering home for everything around **42** and his companion cannon, **Unit 13** — character lore, visual consistency rules, structured data, planned animations, and the interactive app/showcase built around his story:
@@ -54,7 +70,7 @@ The creative and engineering home for everything around **42** and his companion
 | [`docs/app-ideas.md`](docs/app-ideas.md) | Software, interactive web app, desktop pet, and game directions |
 | [`data/character.json`](data/character.json) | Pretty-printed, machine-readable character data for apps & animations |
 | [`assets/reference/`](assets/reference/) | Settled high-resolution reference art sheets (`.webp`) |
-| [`animations/`](animations/) | Storyboards, motion tests, and animation exports *(upcoming)* |
+| [`animations/`](animations/) | Expressions, key poses, 2D VFX sheet, story color script & cited style guide ([`animations/README.md`](animations/README.md)) |
 | [`app/`](app/) | Interactive web companion / showcase app *(upcoming)* |
 | [`design/`](design/) | 3D modeling, rigging, and physical figure design files *(upcoming)* |
 
@@ -64,7 +80,7 @@ The creative and engineering home for everything around **42** and his companion
 
 - **Character & Visual Bible:** Settled (2026-12-29)
 - **Story:** Outline drafted — next chapter open (*first friend*, or *Unit 13 breaks*)
-- **Animations:** Planned — ready to stage in `animations/`
+- **Animations:** Pre-production pack staged in [`animations/`](animations/) (expressions, key poses, 2D VFX guide, color script & cited *Vox Machina* FX references)
 - **Interactive App / Showcase:** Direction under selection (see [`docs/app-ideas.md`](docs/app-ideas.md))
 - **3D Model / Figure:** Planned in `design/`
 
