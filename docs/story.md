@@ -1,6 +1,6 @@
 # M.O.R.T.A.L.-42 and Unit 13 — Background Story (outline)
 
-Updated canon outline (2027-01-01). Full narrative prose lives in [`docs/character-bible.md`](character-bible.md#3-backstory--the-birth--war--wandering--loss--breaking-13--hope).
+Updated canon outline (2027-01-01). Full narrative prose lives in [`docs/character-bible.md`](character-bible.md#3-backstory--the-birth--war--wandering--loss--breaking-13--hope) (繁體中文版：[`docs/story-zh.md`](story-zh.md)).
 
 ## Chapter 1 — The Birth
 

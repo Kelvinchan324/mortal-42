@@ -9,6 +9,7 @@
 [![CHARACTER BIBLE](https://img.shields.io/badge/COMPLETE-CHARACTER%20BIBLE-DC2626?style=for-the-badge)](docs/character-bible.md)
 [![CHARACTER SUMMARY](https://img.shields.io/badge/SUMMARY-UNIT%2042%20%26%20UNIT%2013-EF4444?style=for-the-badge)](docs/character.md)
 [![STORY OUTLINE](https://img.shields.io/badge/STORY-BIRTH%20%E2%86%92%20HOPE-0EA5E9?style=for-the-badge)](docs/story.md)
+[![故事（繁體中文）](https://img.shields.io/badge/%E6%95%85%E4%BA%8B-%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-0284C7?style=for-the-badge)](docs/story-zh.md)
 [![DESIGN RULES](https://img.shields.io/badge/VISUAL%20BIBLE-DESIGN%20RULES-1E293B?style=for-the-badge)](docs/design-rules.md)
 <br/>
 [![APP & ANIMATION IDEAS](https://img.shields.io/badge/ROADMAP-APP%20%26%20ANIMATIONS-7C3AED?style=for-the-badge)](docs/app-ideas.md)
@@ -68,6 +69,7 @@ The creative and engineering home for everything around **42** and his companion
 | [`docs/character-bible.md`](docs/character-bible.md) | **Complete Character Bible** — settled visual canon, polished 6-chapter prose backstory, campaign hooks, D&D 5e sheet template & homebrew rules |
 | [`docs/character.md`](docs/character.md) | Concise reference notes: concept, appearance, weapons, and homebrew *Overthink Short-Circuit* mechanic |
 | [`docs/story.md`](docs/story.md) | Background story arc: **The Birth → War → Wandering → The First Friend → Breaking 13 → Party / Hope** |
+| [`docs/story-zh.md`](docs/story-zh.md) | 完整六章背景故事（繁體中文版）— 誕生 → 戰爭 → 流浪 → 第一位摯友 → 擊碎 13 號機 → 隊伍與希望 |
 | [`docs/design-rules.md`](docs/design-rules.md) | Settled visual canon — strict palette, anatomy, weapon, and text rules |
 | [`docs/app-ideas.md`](docs/app-ideas.md) | Software, interactive web app, desktop pet, and game directions |
 | [`data/character.json`](data/character.json) | Pretty-printed, machine-readable character data for apps & animations |
