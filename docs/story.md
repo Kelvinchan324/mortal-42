@@ -1,32 +1,67 @@
-# M.O.R.T.A.L.-42 and Unit 13 — Background Story (outline)
+# M.O.R.T.A.L.-42 and Unit 13 — Illustrated Backstory
 
-Updated canon outline (2027-01-01). Full narrative prose lives in [`docs/character-bible.md`](character-bible.md#3-backstory--the-birth--war--wandering--the-first-friend--breaking-13-free--hope) (繁體中文版：[`docs/story-zh.md`](story-zh.md)).
+Six chapters, 31 illustrations, and four animation clips. Read each gallery left to right, then down. Select an image to open it full-size.
 
-## Chapter 1 — The Birth
+[Birth](#1-the-birth) · [War](#2-war-and-the-scientists-death) · [Wandering](#3-wandering-and-the-blind-teacher) · [First Friend](#4-the-first-friend) · [Rescue](#5-breaking-unit-13-free) · [Hope](#6-party-and-hope)
+
+[Full character bible](character-bible.md) · [繁體中文故事](story-zh.md) · [Listen in the Campaign Console](https://mortal-42-campaign-console.pointyloom32.chatgpt.site/)
+
+## 1. The Birth
 
 A pioneering scientist in a D&D world studies a new frontier — arcane particle physics and precision engineering — alongside the man she loves, hoping to build something that makes the world better. One early failed prototype is **Unit 13**, stamped with an unlucky number and shunned like a black cat that brings misfortune, though on the inside it is genuinely good (just caring in clumsy, wrong ways).
 
 When a catastrophic surge strikes their **Collision Center** — an arcane particle-collider experiment requiring a rare resonance/component that **only her loved one could work with** — he dies inside the chamber holding containment steady to save her, leaving a **fragment of his soul** bound inside the glowing blue particle energy. Grief drives her to build that glowing blue particle core into a clone/vessel of him. Short on funding, she accepts backing from a shadowy organization that secretly embeds a darker military weapons plot (`M.O.R.T.A.L.-42`) into the project without her knowledge — seeing a Warforged core as the only way to weaponize what died with him. Because of that lost soul-fragment inside his glowing blue core, **42 can feel for the very first time** as he listens to her whispered stories in the dark. Convinced that feeling only leads to ruin, **the scientist deliberately tries to become more and more robot-like** — pruning away warmth, tears, and emotion into pure routine, calculation, and detachment so nothing can hurt her again — while **42 moves in the exact opposite direction**, absorbing the humanity she is trying to discard and growing quietly more human.
 
-## Chapter 2 — War & The Death of the Scientist
+| | | |
+| :--- | :--- | :--- |
+| **01. The dream and Unit 13**<br>[![The dream and Unit 13](../animations/cutscenes/01a-the-dream-and-unit-13.webp)](../animations/cutscenes/01a-the-dream-and-unit-13.webp)<br>Two researchers imagine using arcane engineering to help people. Their eager prototype, Unit 13, keeps getting in the way. | **02. The Collision Center sacrifice**<br>[![The Collision Center sacrifice](../animations/cutscenes/01b-collision-center-sacrifice.webp)](../animations/cutscenes/01b-collision-center-sacrifice.webp)<br>The scientist’s partner holds containment long enough to save her. A fragment of his soul remains in the blue particle energy. | **03. The captured harmonic**<br>[![The captured harmonic](../animations/cutscenes/01-the-captured-harmonic.png)](../animations/cutscenes/01-the-captured-harmonic.png)<br>After the accident, the scientist recovers the blue resonance that holds the last trace of her partner. |
+| **04. The sponsor’s blueprint**<br>[![The sponsor’s blueprint](../animations/cutscenes/01b2-the-sponsors-blueprint.png)](../animations/cutscenes/01b2-the-sponsors-blueprint.png)<br>A private sponsor funds her work on a new vessel while concealing its military purpose. | **05. 42 awakens**<br>[![42 awakens](../animations/cutscenes/01-the-birth.webp)](../animations/cutscenes/01-the-birth.webp)<br>The scientist installs the blue core and awakens the construct built in her partner’s image. | **06. The whispered stories**<br>[![The whispered stories](../animations/cutscenes/01c-the-whispered-stories.png)](../animations/cutscenes/01c-the-whispered-stories.png)<br>As she tells 42 about the man she lost, he begins to feel. |
+| **07. The scientist’s routine**<br>[![The scientist’s routine](../animations/cutscenes/01d-the-scientists-routine.png)](../animations/cutscenes/01d-the-scientists-routine.png)<br>She turns a portrait face-down and goes back to her checklist. 42 reaches for the portrait. |   |   |
+
+## 2. War and the Scientist’s Death
 
 The organization's hidden agenda triggers war, pulling 42 and Unit 13 into battle as living artillery (hand transforming into a plain-barrel cannon tethered to his heart core, cyberpunk long gun, Unit 13 fighting beside him). When the truth surfaces amid the chaos of war, **the scientist dies — caused by 42 and Unit 13 themselves**. As 42's chest armor tears jaggedly open over the core, a **fragment of the scientist's soul** binds into the glowing blue energy alongside her loved one's. In the collapse and scramble at the war's end, **Unit 13 is lost in the wreckage**, leaving **42 completely alone**.
 
-## Chapter 3 — Wandering & The Blind Teacher
+| | | |
+| :--- | :--- | :--- |
+| **01. The organization collects**<br>[![The organization collects](../animations/cutscenes/02a-the-organization-collects.png)](../animations/cutscenes/02a-the-organization-collects.png)<br>The organization takes 42 and Unit 13 out of the lab and into the war. | **02. The scientist discovers the truth**<br>[![The scientist discovers the truth](../animations/cutscenes/02-the-scientist-discovers-the-truth.png)](../animations/cutscenes/02-the-scientist-discovers-the-truth.png)<br>She finds the military plans hidden beneath her designs and realizes what the sponsors intended for both constructs. | **03. War and her death**<br>[![War and her death](../animations/cutscenes/02-war-and-her-death.webp)](../animations/cutscenes/02-war-and-her-death.webp)<br>The scientist dies trying to stop the deployment. A fragment of her soul joins her partner’s in 42’s core.<br>[Watch: Heart-cable firing](../animations/clips/heart-cable-firing-vox-machina.mp4) |
+| **04. Losing Unit 13**<br>[![Losing Unit 13](../animations/cutscenes/02b-losing-unit-13.png)](../animations/cutscenes/02b-losing-unit-13.png)<br>The battlefield collapses around the two constructs, and 42 loses sight of his companion. |   |   |
+
+## 3. Wandering and the Blind Teacher
 
 Alone after the war, 42 wanders the outside world. The dual soul-fragments in his glowing blue core bleed phantom memories and conflicting emotions into his mind — blurring what belongs to *them* and what belongs to *42* — while grief and paradoxes trigger his short-circuit (`deta deta nein`). Along the road, he meets **a blind man** who cannot see 42's frightening combat chassis or unfinished face, and who teaches 42 how to truly *see* the world for himself — leaving him with the words he still carries (*"Seeing is believing, but sometimes the most real things in the world are the things we can't see."*). Deep down 42 actually feels the answer, yet tries to explain it through patterns and equations and cannot get far — leading him to kneel alone on a golden plain and keep a small white flower without a formula for why.
 
-## Chapter 4 — The First Friend
+| | | |
+| :--- | :--- | :--- |
+| **01. Alone and short-circuiting**<br>[![Alone and short-circuiting](../animations/cutscenes/03a-alone-and-short-circuit.webp)](../animations/cutscenes/03a-alone-and-short-circuit.webp)<br>The two souls leave 42 with borrowed memories he cannot reconcile. | **02. The village steps aside**<br>[![The village steps aside](../animations/cutscenes/03-the-village-steps-aside.png)](../animations/cutscenes/03-the-village-steps-aside.png)<br>In a village market, people make room out of fear. 42 passes through alone. | **03. The blind traveler**<br>[![The blind traveler](../animations/cutscenes/03-wandering-blind-teacher.webp)](../animations/cutscenes/03-wandering-blind-teacher.webp)<br>A blind traveler takes 42 as a companion and teaches him to pay attention beyond his visor. |
+| **04. Listening on the bridge**<br>[![Listening on the bridge](../animations/cutscenes/03b-the-road-with-the-blind-teacher.png)](../animations/cutscenes/03b-the-road-with-the-blind-teacher.png)<br>They pause on a stone bridge to listen to the stream. | **05. Patterns and equations**<br>[![Patterns and equations](../animations/cutscenes/03c-patterns-and-equations.webp)](../animations/cutscenes/03c-patterns-and-equations.webp)<br>42 tries to put what he feels into formulas. | **06. Keeping the white flower**<br>[![Keeping the white flower](../animations/cutscenes/03d-keeping-the-white-flower.png)](../animations/cutscenes/03d-keeping-the-white-flower.png)<br>42 stops for a small white flower and keeps it without knowing why. |
 
-Opening himself to the world, 42 makes his **first real friend** — a woman who grows **close to a lover**. Yet **because of him**, she is lost forever. Unlike the scientist, she does **not** die; she simply vanishes beyond his reach, and **42 never learns why she left or what she had become** — leaving him truly alone once more.
+## 4. The First Friend
 
-## Chapter 5 — Breaking Unit 13 Free
+Opening himself to the world, 42 makes his **first real friend**, a woman who grows **close to a lover**. When borrowed memories pull him away from the present, she stays with him. Then she vanishes, and 42 believes his presence set it in motion. He searches the roads with her scarf and returns to their empty campfire, replaying his memories for a clue. She is still alive somewhere, but he never learns why she left or what became of her.
+
+| | | |
+| :--- | :--- | :--- |
+| **01. Days with his first friend**<br>[![Days with his first friend](../animations/cutscenes/04a-days-with-first-friend.webp)](../animations/cutscenes/04a-days-with-first-friend.webp)<br>Travel and quiet evenings draw 42 and his first friend closer. | **02. Anchored in the present**<br>[![Anchored in the present](../animations/cutscenes/04c-anchored-in-the-present.png)](../animations/cutscenes/04c-anchored-in-the-present.png)<br>She sits beside him when a borrowed memory pulls him away from the present. | **03. The empty log**<br>[![The empty log](../animations/cutscenes/04-the-first-friend.webp)](../animations/cutscenes/04-the-first-friend.webp)<br>She vanishes. Her fate remains unknown. |
+| **04. Searching for his first friend**<br>[![Searching for his first friend](../animations/cutscenes/04b-searching-for-his-first-friend.png)](../animations/cutscenes/04b-searching-for-his-first-friend.png)<br>42 follows what little of her trail he can find, her scarf still in his hands. | **05. Replaying her memory**<br>[![Replaying her memory](../animations/cutscenes/04-replaying-her-memory.png)](../animations/cutscenes/04-replaying-her-memory.png)<br>At the empty campfire, 42 runs the memory again. He still cannot explain why she vanished. |   |
+
+## 5. Breaking Unit 13 Free
 
 At his loneliest point, the **two souls inside 42's glowing blue heart core** resonate together and **guide him** toward the hidden compound where the **lost Unit 13** is clamped in suppression shackles, slated for scrap. To save Unit 13, **42 has to face the hard truth that he is completely alone** — nobody is coming to help him — and walk back into the organization's shadows by himself anyway. Blasting the vault locks with his blue heart-tethered hand cannon and wrenching off the clamps, 42 **breaks Unit 13 free** into the rain — reuniting the two constructs so neither belongs to any lab, sponsor, or army ever again.
 
-## Chapter 6 — Party / Hope
+| | | |
+| :--- | :--- | :--- |
+| **01. Guided by two souls**<br>[![Guided by two souls](../animations/cutscenes/05a-guided-by-two-souls.webp)](../animations/cutscenes/05a-guided-by-two-souls.webp)<br>The two souls in 42’s core guide him to the compound holding Unit 13. | **02. Unit 13 awaits scrap**<br>[![Unit 13 awaits scrap](../animations/cutscenes/05-unit-13-awaiting-scrap.png)](../animations/cutscenes/05-unit-13-awaiting-scrap.png)<br>Inside the vault, Unit 13 waits in suppression shackles. | **03. Breaking Unit 13 free**<br>[![Breaking Unit 13 free](../animations/cutscenes/05-breaking-unit-13-free.webp)](../animations/cutscenes/05-breaking-unit-13-free.webp)<br>42 enters alone and frees Unit 13 from its suppression shackles.<br>[Watch: Breakout animation test](../animations/clips/05-breaking-unit-13-free-wan22-test.mp4) |
+| **04. The last clamp**<br>[![The last clamp](../animations/cutscenes/05-the-last-clamp.png)](../animations/cutscenes/05-the-last-clamp.png)<br>42 kneels by Unit 13 and pulls away the final restraint. | **05. Free in the rain**<br>[![Free in the rain](../animations/cutscenes/05b-free-in-the-rain.png)](../animations/cutscenes/05b-free-in-the-rain.png)<br>Beyond the compound, Unit 13 rests its barrel against 42’s knee. |   |
+
+## 6. Party and Hope
 
 Reunited with the freed Unit 13, 42 meets an adventuring party who invite them to sit by their campfire in the evening rain. Carrying his creator's whispered stories, the blind teacher's way of seeing, and the quiet strength of having faced his own solitude to save 13, 42 chooses hope — trying, by his own will, to be human. He shows care through actions instead of words: tuning 13's worn joints, standing between the party and danger, holding his cloak over 13 in the rain, and finally releasing his mask to reveal his unfinished warm-tan half-face and soft blue eyes.
+
+| | | |
+| :--- | :--- | :--- |
+| **01. An invitation in the rain**<br>[![An invitation in the rain](../animations/cutscenes/06-party-hope.webp)](../animations/cutscenes/06-party-hope.webp)<br>An adventuring party beckons while 42 shields Unit 13 with his cloak. | **02. A place by the fire**<br>[![A place by the fire](../animations/cutscenes/06a-a-place-by-the-fire.png)](../animations/cutscenes/06a-a-place-by-the-fire.png)<br>The party makes room. With his mask beside him, 42 rests a hand on Unit 13 as it settles by the fire.<br>[Watch: 42 releases his mask](../animations/clips/mask-release-vox-machina.mp4) | **03. Mending Unit 13**<br>[![Mending Unit 13](../animations/cutscenes/06-mending-unit-13.png)](../animations/cutscenes/06-mending-unit-13.png)<br>Beside the fire, 42 fits a cover plate back onto Unit 13’s foreleg.<br>[Watch: Campfire repair animation](../animations/clips/campfire-repair-13.mp4) |
+| **04. Walking toward morning**<br>[![Walking toward morning](../animations/cutscenes/06-walking-toward-morning.png)](../animations/cutscenes/06-walking-toward-morning.png)<br>At dawn, 42 and Unit 13 follow the party into the valley. |   |   |
 
 ## Open campaign hooks
 
