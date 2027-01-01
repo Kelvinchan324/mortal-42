@@ -1,6 +1,6 @@
 # M.O.R.T.A.L.-42 & Unit 13 — Animation & 2D VFX Production Pack
 
-Pre-production animation sheets, 2D VFX breakdowns, and chapter color scripts for **M.O.R.T.A.L.-42** and **Unit 13**, designed to support upcoming 2D/3D animation tests, the emotion-learning companion UI, and desktop pet states outlined in [`docs/app-ideas.md`](../docs/app-ideas.md) and [`docs/story.md`](../docs/story.md).
+Pre-production animation sheets, 2D VFX breakdowns, and chapter color scripts for **M.O.R.T.A.L.-42** and **Unit 13**, with rendered motion tests and notes for future companion and desktop pet ideas. [App ideas](../docs/app-ideas.md) · [Campaign Console source](../app/).
 
 All sheets follow the settled canon in [`docs/design-rules.md`](../docs/design-rules.md) and use a cohesive 2D ink-and-gouache production aesthetic inspired by *The Legend of Vox Machina* (Titmouse Animation).
 
@@ -46,10 +46,10 @@ Hand-drawn 2D cel-FX breakdowns tailored to 42 and Unit 13's mechanics, built wi
 
 ---
 
-### 4. Six-Chapter Story Color Script & Full 12-Beat Illustrated Cutscene Sequence
+### 4. Six-Chapter Story Color Script and Original Cutscenes
 [`story-color-script-arc.webp`](story-color-script-arc.webp)
 
-Lighting, atmosphere, and 5-swatch color-key roadmap matching the 6-chapter narrative in [`docs/character-bible.md`](../docs/character-bible.md) and [`docs/story-zh.md`](../docs/story-zh.md), expanded into **12 full-resolution 16:9 standalone cutscene paintings** in [`animations/cutscenes/`](cutscenes/) — with every past human face 42 knew rendered with a soft painterly memory-blur:
+The color script sets the lighting and palette for each chapter. The full storyboard has **31 chronological cutscenes**. See the [English gallery](../docs/story.md) or the [Traditional Chinese gallery](../docs/story-zh.md) for every frame. The 12 original production frames are shown below.
 
 * **01A THE DREAM & UNIT 13** ([`cutscenes/01a-the-dream-and-unit-13.webp`](cutscenes/01a-the-dream-and-unit-13.webp)) — Sunlit arcane particle-physics lab before tragedy; the scientist & her loved one (both faces memory-blurred) lean over a glowing blueprint while clumsy headless Unit 13 knocks over sparks and brass coils.
 * **01B COLLISION CENTER SACRIFICE** ([`cutscenes/01b-collision-center-sacrifice.webp`](cutscenes/01b-collision-center-sacrifice.webp)) — The collider surges in blinding blue-white lightning; her loved one grips the stabilizing core alone as light dissolves his face while the scientist (memory-blurred profile) presses against the glass.
