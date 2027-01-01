@@ -1,8 +1,15 @@
 # M.O.R.T.A.L.-42 Campaign Console
 
-The console includes a character sheet, Artificer choices, a Unit 13 tracker, and a searchable D&D session journal.
+The console includes a character sheet, Artificer choices, a Unit 13 tracker, a searchable D&D session journal, and six illustrated story chapters.
 
 [Open the private hosted console](https://mortal-42-campaign-console.pointyloom32.chatgpt.site).
+
+## Install on your phone or iPad
+
+- **iPhone or iPad:** Open the hosted console in Safari, then choose **Share → Add to Home Screen**. Enable **Open as Web App** if shown, and tap **Add**.
+- **Android:** Open the hosted console in Chrome and choose **Install app** or **Add to Home screen**.
+
+In **Story mode**, pick a chapter and tap **Read aloud** to hear it in your device's English voice. Each chapter also includes a transcript.
 
 ## Run locally
 

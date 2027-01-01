@@ -76,7 +76,7 @@ The creative and engineering home for everything around **42** and his companion
 | [`data/character.json`](data/character.json) | Pretty-printed, machine-readable character data for apps & animations |
 | [`assets/reference/`](assets/reference/) | Settled high-resolution reference art sheets (`.webp`) |
 | [`animations/`](animations/) | Expressions, key poses, 2D VFX sheet, story color script & cited style guide ([`animations/README.md`](animations/README.md)) |
-| [`app/`](app/) | Campaign Console source for the character sheet, Artificer loadout, Unit 13 tracker, and session journal |
+| [`app/`](app/) | Installable Campaign Console with a character sheet, Artificer loadout, Unit 13 tracker, session journal, and read-aloud Story mode |
 | [`design/`](design/) | 3D modeling, rigging, and physical figure design files *(upcoming)* |
 
 ---
@@ -105,7 +105,7 @@ mortal-42/
 - **Character & Visual Bible:** Complete ([`docs/character-bible.md`](docs/character-bible.md) + 7 *Vox Machina*-style reference sheets)
 - **Story:** Full 6-chapter backstory prose complete in [`docs/character-bible.md`](docs/character-bible.md); campaign mysteries open (*what became of his first friend*, *the shadow organization*, *Collision Center secret*)
 - **Animations:** Active. See the [illustrated backstory](#illustrated-backstory), [production sheets and workflows](animations/README.md), and [breakout motion test](animations/clips/05-breaking-unit-13-free-wan22-test.mp4).
-- **Campaign Console:** Private web app for managing 42 and recording play sessions. [Open the live app](https://mortal-42-campaign-console.pointyloom32.chatgpt.site) or [run it locally](app/README.md).
+- **Campaign Console:** Install the private web app on your phone or iPad to manage 42, record play sessions, and listen to his six-chapter backstory. [Open the live app](https://mortal-42-campaign-console.pointyloom32.chatgpt.site) or [read the setup guide](app/README.md).
 - **3D Model / Figure:** Planned in `design/`
 
 ---
