@@ -68,8 +68,8 @@ The creative and engineering home for everything around **42** and his companion
 | :--- | :--- |
 | [`docs/character-bible.md`](docs/character-bible.md) | **Complete Character Bible** — settled visual canon, polished 6-chapter prose backstory, campaign hooks, D&D 5e sheet template & homebrew rules |
 | [`docs/character.md`](docs/character.md) | Concise reference notes: concept, appearance, weapons, and homebrew *Overthink Short-Circuit* mechanic |
-| [`docs/story.md`](docs/story.md) | Background story arc: **The Birth → War → Breaking 13 Free → Wandering → The First Friend → Party / Hope** |
-| [`docs/story-zh.md`](docs/story-zh.md) | 完整六章背景故事（繁體中文版）— 誕生 → 戰爭 → 戰後救出 13 號機 → 流浪 → 第一位摯友 → 隊伍與希望 |
+| [`docs/story.md`](docs/story.md) | Background story arc: **The Birth → War → Wandering → The First Friend → Breaking 13 Free → Party / Hope** |
+| [`docs/story-zh.md`](docs/story-zh.md) | 完整六章背景故事（繁體中文版）— 誕生 → 戰爭 → 流浪 → 第一位摯友 → 尋回並救出 13 號機 → 隊伍與希望 |
 | [`docs/design-rules.md`](docs/design-rules.md) | Settled visual canon — strict palette, anatomy, weapon, and text rules |
 | [`docs/app-ideas.md`](docs/app-ideas.md) | Software, interactive web app, desktop pet, and game directions |
 | [`data/character.json`](data/character.json) | Pretty-printed, machine-readable character data for apps & animations |
