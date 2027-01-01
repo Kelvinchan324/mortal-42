@@ -116,15 +116,17 @@ Pre-production sheets for 2D/3D animation, companion UI states, and desktop-pet 
 | :---: | :---: |
 | <img src="../animations/42-expressions-and-mask-sheet.webp" alt="Expressions and Mask Release Sheet" height="230"> | <img src="../animations/42-13-action-key-poses.webp" alt="Action Key Poses Sheet" height="230"> |
 
-| 2D VFX & Effects Sheet | 4-Chapter Story Color Script |
+| 2D VFX & Effects Sheet | 6-Chapter Story Color Script |
 | :---: | :---: |
-| <img src="../animations/42-13-vfx-effects-sheet.webp" alt="2D VFX and Effects Sheet" height="230"> | <img src="../animations/story-color-script-arc.webp" alt="Story Color Script Arc" height="230"> |
+| <img src="../animations/42-13-vfx-effects-sheet.webp" alt="2D VFX and Effects Sheet" height="230"> | <img src="../animations/story-color-script-arc.webp" alt="6-Chapter Story Color Script Arc" height="230"> |
 
 ---
 
 ## 3. Backstory — *The Birth → War → Wandering → The First Friend → Breaking 13 Free → Hope*
 
 ### Chapter 1 — The Birth
+
+<img src="../animations/cutscenes/01-the-birth.webp" alt="Chapter 1 — The Birth" width="820">
 
 In an age of swords and spellcraft, she was trying to build something the world did not yet have a name for: **arcane particle physics and precision engineering** — the study of how invisible motes of raw energy bind, collide, and sustain life inside forged matter.
 
@@ -150,6 +152,8 @@ Meanwhile, the construct she was assembling out of black armor and crimson circu
 
 ### Chapter 2 — War & The Death of the Scientist
 
+<img src="../animations/cutscenes/02-war-and-her-death.webp" alt="Chapter 2 — War & The Death of the Scientist" width="820">
+
 When the organization finally came to collect what they had paid for, the mask dropped — both theirs and the project's.
 
 The blueprints she had signed had never been meant to heal anyone. War erupted, and the organization activated their hidden directives, pulling **M.O.R.T.A.L.-42** and the "failed" **Unit 13** out of the lab and into active combat. His unfinished human face was sealed behind an angular black-and-red tactical visor; his frame was deployed as living artillery. When enemies closed in, his left hand folded into a plain smooth barrel, tethered by a glowing blue cable pulled straight from his chest core — firing raw, unnamed emotion as blinding blue energy because he had no mouth to scream.
@@ -163,6 +167,8 @@ No diagnostic routine could reconcile that moment. As his chest armor tore jagge
 ---
 
 ### Chapter 3 — Wandering & The Blind Teacher
+
+<img src="../animations/cutscenes/03-wandering-blind-teacher.webp" alt="Chapter 3 — Wandering & The Blind Teacher" width="820">
 
 After the war, the armies disbanded and the roads stretched empty ahead of him.
 
@@ -186,6 +192,8 @@ It was during those solitary wandering days, crossing a bright sunlit golden pla
 
 ### Chapter 4 — The First Friend
 
+<img src="../animations/cutscenes/04-the-first-friend.webp" alt="Chapter 4 — The First Friend" width="820">
+
 Because the blind teacher had taught him to look past threat assessments, 42 eventually dared to let someone walk beside him.
 
 She became his **first real friend** — and over quiet miles, shared fires, and unspoken evenings, something achingly **close to a lover**. She did not treat his silence as coldness or his black-and-red frame as a weapon. When his glowing blue eyes lingered too long on ordinary things, she stayed patient; when the borrowed memories inside his chest confused him, she anchored him in the present. For a brief season, 42 wondered if he was finally done being alone — and if the phantom warmth inside his blue core had finally become his own.
@@ -201,6 +209,8 @@ Was she taken by the organization that still hunted his blueprints? Changed by t
 ---
 
 ### Chapter 5 — Breaking Unit 13 Free
+
+<img src="../animations/cutscenes/05-breaking-unit-13-free.webp" alt="Chapter 5 — Breaking Unit 13 Free" width="820">
 
 With her disappearance, the last illusion broke.
 
@@ -221,6 +231,8 @@ Out beyond the compound walls, soaking in the cold night rain, Unit 13 pressed i
 ---
 
 ### Chapter 6 — Party / Hope
+
+<img src="../animations/cutscenes/06-party-hope.webp" alt="Chapter 6 — Party / Hope" width="820">
 
 Reunited with the freed Unit 13 trotting loyally at his heels, 42 kept walking — carrying his creator's whispered stories, the blind teacher's words, the unanswered absence of his first friend, and the quiet strength he had found the night he faced his own solitude.
 

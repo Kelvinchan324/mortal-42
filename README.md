@@ -53,10 +53,10 @@ Pre-production sheets built for upcoming 2D/3D animations, the emotion-learning 
 | <img src="animations/42-expressions-and-mask-sheet.webp" alt="M.O.R.T.A.L.-42 expressions and mask release sheet" height="250"> | <img src="animations/42-13-action-key-poses.webp" alt="M.O.R.T.A.L.-42 and Unit 13 action key poses" height="250"> |
 | *4-step mask release + 6 eye-only emotion states (strictly no mouth)* | *Idle, cloak stride, protector stance, repairing 13, white flower & short-circuit* |
 
-| 2D VFX & Effects Sheet | 4-Chapter Story Color Script |
+| 2D VFX & Effects Sheet | 6-Chapter Story Color Script |
 | :---: | :---: |
-| <img src="animations/42-13-vfx-effects-sheet.webp" alt="M.O.R.T.A.L.-42 and Unit 13 2D VFX sheet" height="250"> | <img src="animations/story-color-script-arc.webp" alt="Four-chapter story color script" height="250"> |
-| *Heart tether, muzzle flash, Unit 13 modes & short-circuit sparks* | *Lighting & color-key arc: Forge → War → Wandering → Party / Hope* |
+| <img src="animations/42-13-vfx-effects-sheet.webp" alt="M.O.R.T.A.L.-42 and Unit 13 2D VFX sheet" height="250"> | <img src="animations/story-color-script-arc.webp" alt="Six-chapter story color script" height="250"> |
+| *Heart tether, muzzle flash, Unit 13 modes & short-circuit sparks* | *Lighting & color-key arc + 6 standalone 16:9 cutscene paintings in [`animations/cutscenes/`](animations/cutscenes/)* |
 
 ---
 
@@ -84,7 +84,7 @@ The creative and engineering home for everything around **42** and his companion
 
 - **Character & Visual Bible:** Complete ([`docs/character-bible.md`](docs/character-bible.md) + 7 *Vox Machina*-style reference sheets)
 - **Story:** Full 6-chapter backstory prose complete in [`docs/character-bible.md`](docs/character-bible.md); campaign mysteries open (*what became of his first friend*, *the shadow organization*, *Collision Center secret*)
-- **Animations:** Pre-production pack staged in [`animations/`](animations/) (expressions, key poses, 2D VFX guide, color script & cited *Vox Machina* FX references)
+- **Animations:** Pre-production pack staged in [`animations/`](animations/) (expressions, key poses, 2D VFX guide, 6-chapter color script, 6 standalone 16:9 cutscenes & cited *Vox Machina* FX references)
 - **Interactive App / Showcase:** Direction under selection (see [`docs/app-ideas.md`](docs/app-ideas.md))
 - **3D Model / Figure:** Planned in `design/`
 

@@ -46,16 +46,27 @@ Hand-drawn 2D cel-FX breakdowns tailored to 42 and Unit 13's mechanics, built wi
 
 ---
 
-### 4. Four-Chapter Story Color Script (`Forge → War → Wandering → Party`)
+### 4. Six-Chapter Story Color Script & Standalone Cutscenes (`The Birth → War → Wandering → First Friend → Breaking 13 Free → Hope`)
 [`story-color-script-arc.webp`](story-color-script-arc.webp)
 
-Lighting, atmosphere, and color-key roadmap for an animated short following [`docs/story.md`](../docs/story.md), complete with 5-swatch palette keys beneath each chapter beat:
-* **01 FORGE:** Soot-dark foundry + molten crimson-amber forge light contrasting with cool daylight at the exit doorway.
-* **02 WAR:** Turbulent ember-lit orange/crimson battlefield smoke against piercing electric-blue emotional cannon fire.
-* **03 WANDERING:** Bright sunlit Exandria golden-ochre hills and painterly cerulean/cream clouds around the white flower.
-* **04 PARTY / HOPE:** Cooling dusk rain softening toward a warm golden campfire as unmasked 42 shelters Unit 13 beneath his cloak.
+Lighting, atmosphere, and 5-swatch color-key roadmap matching the full 6-chapter narrative in [`docs/character-bible.md`](../docs/character-bible.md) and [`docs/story-zh.md`](../docs/story-zh.md), backed by six full-resolution 16:9 standalone cutscene paintings in [`animations/cutscenes/`](cutscenes/):
 
-<img src="story-color-script-arc.webp" alt="M.O.R.T.A.L.-42 and Unit 13 Story Color Script" width="880">
+* **01 THE BIRTH** ([`cutscenes/01-the-birth.webp`](cutscenes/01-the-birth.webp)) — Nighttime arcane particle-physics lab with the glowing blue Collision Center collider ring behind glass; the cold, guarded scientist calibrates 42's glowing blue geared chest core while unmasked 42 quietly wakes and headless Unit 13 watches beside a toppled coil.
+* **02 WAR & HER DEATH** ([`cutscenes/02-war-and-her-death.webp`](cutscenes/02-war-and-her-death.webp)) — Crimson-orange battlefield smoke contrasting with 42's electric-blue heart-tethered hand cannon and Unit 13's flames, as a pale-blue soul ribbon drifts from the fallen scientist into 42's chest core.
+* **03 WANDERING & THE BLIND TEACHER** ([`cutscenes/03-wandering-blind-teacher.webp`](cutscenes/03-wandering-blind-teacher.webp)) — Bright sunlit golden-ochre hills; solitary hooded 42 (alone, without Unit 13) kneels gently to touch a single white wildflower beside the serene blind man leaning on his staff.
+* **04 THE FIRST FRIEND** ([`cutscenes/04-the-first-friend.webp`](cutscenes/04-the-first-friend.webp)) — Dying twilight campfire embers vs. deep indigo mist; solitary 42 stares at the empty space on the log beside a forgotten scarf and mug while a woman's distant silhouette vanishes down the misty road.
+* **05 BREAKING UNIT 13 FREE** ([`cutscenes/05-breaking-unit-13-free.webp`](cutscenes/05-breaking-unit-13-free.webp)) — Rain-drenched night breakout inside a dark containment vault lit by red alarm beacons; facing his solitude alone, 42 blasts the locks apart with his blue heart-tethered cannon as headless Unit 13 leaps free from snapped shackles in a sweep of flame.
+* **06 PARTY / HOPE** ([`cutscenes/06-party-hope.webp`](cutscenes/06-party-hope.webp)) — Gentle pine-forest rain warming toward a golden campfire; unmasked, mouthless 42 rests his red-slit mask on the damp grass and holds his tattered cloak like a roof over reunited Unit 13 as a welcoming adventuring party waves them over.
+
+<img src="story-color-script-arc.webp" alt="M.O.R.T.A.L.-42 and Unit 13 6-Chapter Story Color Script" width="880">
+
+| 01 — The Birth | 02 — War & Her Death | 03 — Wandering & Blind Teacher |
+| :---: | :---: | :---: |
+| <img src="cutscenes/01-the-birth.webp" alt="Chapter 1 — The Birth" width="280"> | <img src="cutscenes/02-war-and-her-death.webp" alt="Chapter 2 — War and Her Death" width="280"> | <img src="cutscenes/03-wandering-blind-teacher.webp" alt="Chapter 3 — Wandering and Blind Teacher" width="280"> |
+
+| 04 — The First Friend | 05 — Breaking Unit 13 Free | 06 — Party / Hope |
+| :---: | :---: | :---: |
+| <img src="cutscenes/04-the-first-friend.webp" alt="Chapter 4 — The First Friend" width="280"> | <img src="cutscenes/05-breaking-unit-13-free.webp" alt="Chapter 5 — Breaking Unit 13 Free" width="280"> | <img src="cutscenes/06-party-hope.webp" alt="Chapter 6 — Party and Hope" width="280"> |
 
 ---
 
