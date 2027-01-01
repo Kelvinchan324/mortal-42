@@ -1,25 +1,23 @@
 # M.O.R.T.A.L.-42 與 13 號機 — 背景故事（繁體中文版）
 
 *從誕生、戰爭、獨自流浪、第一位摯友、直面孤獨並救出 13 號機，到最終選擇希望與成為人類的六章故事。*  
-*English prose & full Character Bible: [`docs/character-bible.md`](character-bible.md)*
+全篇共六章，收錄 **31 張依劇情排列的插圖**與四段動畫。每章圖集由左至右、由上至下閱讀，點選圖片可開啟原圖。
+
+[誕生](#第一章--誕生) · [戰爭](#第二章--戰爭與科學家之死) · [流浪](#第三章--流浪與失明旅人) · [第一位摯友](#第四章--第一位摯友) · [救出-13-號機](#第五章--尋回並救出-13-號機) · [希望](#第六章--隊伍與希望)
+
+[English illustrated story](story.md) · [完整角色設定集](character-bible.md) · [在 Campaign Console 聆聽故事（英文）](https://mortal-42-campaign-console.pointyloom32.chatgpt.site/)
 
 ---
 
 ## 第一章 — 誕生
 
-<img src="../animations/cutscenes/01a-the-dream-and-unit-13.webp" alt="第一章 — 昔日夢想與 13 號機" width="820">
-
 在劍與魔法交織的時代裡，她試圖開創一門世人連名字都還未曾聽過的新領域：**奧術粒子物理與精密工程**——研究無形的原始魔能微粒如何在鍛造物質中碰撞、結合，並維繫生命般的運轉。
 
-起初，她並不是孤身一人。站在她身旁的，是她深愛著的男人——既是並肩鑽研的夥伴，也是她心之所向。兩人曾懷抱同一個夢想：將狂暴難測的魔能化作純淨而持久的機械，用來治癒傷痛、庇護平凡人。當然，並非每一件實驗品都能成功。其中一件早期試作體是一具沒有頭顱的四足機動砲架，單枚藍色光學核心直接嵌在脊背延展出的平滑砲管裡。它被記錄為失敗品，側腹印上褪色的編號 `13`。就像一隻穿過工坊的黑貓，**13 號機**走到哪裡，似乎總會帶來厄運——線圈燒斷、測試走火、工作台崩塌。但在它簡單的迴路深處，13 從不懷抱惡意；它內心純粹而善良、忠誠且渴望保護他人，只是表達善意的方式總是笨拙又走偏，往往在想幫忙的時候反而把事情弄壞。
-
-<img src="../animations/cutscenes/01b-collision-center-sacrifice.webp" alt="第一章 — 碰撞中心的犧牲" width="820">
+起初，她並不是孤身一人。站在她身旁的，是她深愛著的男人——既是並肩鑽研的夥伴，也是她心之所向。兩人曾懷抱同一個夢想：將狂暴難測的魔能化作純淨而持久的機械，用來治癒傷痛、庇護平凡人。當然，並非每一件實驗品都能成功。其中一件早期試作體是一具沒有頭顱的四足機動砲架，單枚藍色光學核心嵌在砲管後方的側面裝甲上。它被記錄為失敗品，側腹印上褪色的編號 `13`。就像一隻穿過工坊的黑貓，**13 號機**走到哪裡，似乎總會帶來厄運——線圈燒斷、測試走火、工作台崩塌。但在它簡單的迴路深處，13 從不懷抱惡意；它內心純粹而善良、忠誠且渴望保護他人，只是表達善意的方式總是笨拙又走偏，往往在想幫忙的時候反而把事情弄壞。
 
 直到那場發生在**碰撞中心**的意外。
 
 在實驗室最核心處，矗立著一座巨大的奧術粒子對撞環，企圖以不可思議的能量讓元素微粒相撞。然而，中央腔室需要一種極其罕見的諧振調和——某種**唯有他才能操作與承受**的特殊介質與共鳴。任何儀器都無法代勞，也沒有第二位法師或工程師能頂住其中的反饋。在一場關鍵的高能測試中，約束場突然失穩，整座設施瀕臨崩毀。因為只有他辦得到，他獨自留在碰撞中心內死守穩定器，救下了門外的她——自己卻在刺眼的藍白粒子強光中灰飛煙滅，只留下一縷破碎而微弱的**靈魂碎片**，被封鎖在對撞腔室殘餘的幽藍能量裡。
-
-<img src="../animations/cutscenes/01-the-birth.webp" alt="第一章 — 42 號機的誕生" width="820">
 
 實驗室陷入死寂，悲傷徹底掏空了科學家。無法接受失去他的世界，她收集了那團泛著幽光的藍色粒子能量，將其封入一座微型機械約束核心，並以亡者的模樣展開一項近乎禁忌的計畫——她想重新造出他，先從記憶裡最清晰的輪廓開始：那溫潤古銅色、沉靜而帶著善意的半張人臉。然而，悲痛換不來稀有合金與高能粒子線圈。就在經費徹底斷裂之際，一個隱身幕後的神秘組織主動找上門來，提供源源不絕的資金，只在藍圖裡不動聲色地夾雜了幾項「結構規格」。
 
@@ -33,11 +31,17 @@
 
 與此同時，那具由黑紅裝甲與冰冷迴路拼裝而成的機體，卻默默承接了她在暗處遺落的每一則故事、每一分她急欲捨棄的人性。當女人竭盡全力想把自己掏空成冰冷的機器時，這具機器卻在黑暗中悄然學會了如何像人一樣去感受——只可惜，她從未給過他一張能夠開口訴說的嘴。
 
+### 本章圖集
+
+| | | |
+| :--- | :--- | :--- |
+| **01．昔日夢想與 13 號機**<br>[![昔日夢想與 13 號機](../animations/cutscenes/01a-the-dream-and-unit-13.webp)](../animations/cutscenes/01a-the-dream-and-unit-13.webp)<br>兩人想用奧術工程幫助平凡人，熱心的試作機卻常把工坊弄得一團亂。 | **02．碰撞中心的犧牲**<br>[![碰撞中心的犧牲](../animations/cutscenes/01b-collision-center-sacrifice.webp)](../animations/cutscenes/01b-collision-center-sacrifice.webp)<br>她的伴侶留在腔室穩住約束場，救了她，也留下一縷靈魂碎片。 | **03．留存的藍色共鳴**<br>[![留存的藍色共鳴](../animations/cutscenes/01-the-captured-harmonic.png)](../animations/cutscenes/01-the-captured-harmonic.png)<br>事故後，她收集仍帶有伴侶氣息的藍色粒子。 |
+| **04．資助者的藍圖**<br>[![資助者的藍圖](../animations/cutscenes/01b2-the-sponsors-blueprint.png)](../animations/cutscenes/01b2-the-sponsors-blueprint.png)<br>神祕資助者為她的新軀體計畫出資，卻隱瞞了軍事用途。 | **05．42 甦醒**<br>[![42 甦醒](../animations/cutscenes/01-the-birth.webp)](../animations/cutscenes/01-the-birth.webp)<br>她將藍色核心裝入依伴侶樣貌打造的機體。 | **06．暗夜低語**<br>[![暗夜低語](../animations/cutscenes/01c-the-whispered-stories.png)](../animations/cutscenes/01c-the-whispered-stories.png)<br>她說起失去的愛人，42 也在靜靜聆聽中開始感受。 |
+| **07．科學家的日常**<br>[![科學家的日常](../animations/cutscenes/01d-the-scientists-routine.png)](../animations/cutscenes/01d-the-scientists-routine.png)<br>她把相框反扣在桌上，繼續工作。42 卻伸手想看看。 |   |   |
+
 ---
 
 ## 第二章 — 戰爭與科學家之死
-
-<img src="../animations/cutscenes/02-war-and-her-death.webp" alt="第二章 — 戰爭與科學家之死" width="820">
 
 當神秘組織終於前來驗收他們所投資的成果時，一切偽裝同時撕裂。
 
@@ -49,11 +53,16 @@
 
 沒有任何診斷程式能運算那一刻。當 42 的胸甲在爆炸中撕裂出參差不齊的缺口，露出的齒輪與彈簧間幽藍核心劇烈閃爍——竟在最後一刻，將**科學家自己的一縷靈魂碎片**也一併捲入其中，與她至死追尋的愛人並存於他的胸膛裡。他面罩的一側碎裂，露出一隻在紅色雷射縫隙旁靜靜凝視世界的柔和藍眼。在終戰的濃煙、崩塌與組織急於抹去痕跡的混亂之中，**13 號機在殘骸裡走失了**。當 42 踉蹌逃出戰場廢墟時，他成了徹徹底底的**孤身一人**。
 
+### 本章圖集
+
+| | | |
+| :--- | :--- | :--- |
+| **01．組織前來接收**<br>[![組織前來接收](../animations/cutscenes/02a-the-organization-collects.png)](../animations/cutscenes/02a-the-organization-collects.png)<br>神祕組織將 42 與 13 號機帶出實驗室，投入戰爭。 | **02．科學家發現真相**<br>[![科學家發現真相](../animations/cutscenes/02-the-scientist-discovers-the-truth.png)](../animations/cutscenes/02-the-scientist-discovers-the-truth.png)<br>她發現原本的設計背後，藏著組織的軍事計畫。 | **03．戰爭與她的死**<br>[![戰爭與她的死](../animations/cutscenes/02-war-and-her-death.webp)](../animations/cutscenes/02-war-and-her-death.webp)<br>她試圖阻止戰火，卻死於混亂之中。一縷靈魂進入 42 的核心。<br>[觀看動畫：心核纜線射擊](../animations/clips/heart-cable-firing-vox-machina.mp4) |
+| **04．與 13 號機失散**<br>[![與 13 號機失散](../animations/cutscenes/02b-losing-unit-13.png)](../animations/cutscenes/02b-losing-unit-13.png)<br>戰場崩塌，兩具機體在殘骸間失散。 |   |   |
+
 ---
 
 ## 第三章 — 流浪與失明旅人
-
-<img src="../animations/cutscenes/03a-alone-and-short-circuit.webp" alt="第三章 — 戰後孤獨與過載短路" width="820">
 
 戰爭結束後，軍隊解散，前方的道路空曠而漫長。
 
@@ -63,31 +72,30 @@
 
 > *「deta deta nein……deta deta nein……」*
 
-<img src="../animations/cutscenes/03-wandering-blind-teacher.webp" alt="第三章 — 失明旅人與白色小花" width="820">
-
 直到他在遠離戰火的旅途中，遇見了一位**失明的男性旅人**。
 
 正因為他看不見 42 駭人的黑紅輪廓、碎裂的紅光面罩，或是面具下那張未完成的無口半臉，這位失明的老師從未畏懼 42，也從未將他視作冰冷的武器。沿著安靜的鄉間小路，他日復一日地教會 42 **如何真正「看見」這個世界**——不是透過測距雷射、威脅評估或粒子公式，而是去感受午後陽光落在鐵甲上的微溫、風穿過長草時的節奏、不急著尋找解答的靜靜傾聽，以及那些毫無戰術價值卻依然珍貴的脆弱之美。臨別前，他留給 42 一句話，長久地刻在 42 的記憶深處，甚至比任何戰鬥紀錄都更清晰：
 
 > *「眼見為憑，但世上最真實的東西，有時卻是我們看不見的。」*
 
-<img src="../animations/cutscenes/03c-patterns-and-equations.webp" alt="第三章 — 無法解開的規律與方程式" width="820">
-
 在幽藍核心的最深處，42 其實**感覺到了答案**。然而出於本能——受限於出廠時的診斷思維，以及記憶裡殘留的粒子物理手稿——他忍不住試圖用**規律與方程式**去拆解、證明並解釋這份感受。每一次推演都在半途卡死；無論他如何精準地排列變數，始終走不遠。有些最真實的東西，生來就拒絕被算式解開。
 
 就在那些獨自流浪的日子裡，走過一片陽光明媚的金色原野時，42 停下腳步，緩緩單膝跪在一朵孤單盛開在草叢間的白色小花旁。遇見失明老師之前，他的面罩只會將其過濾為地形雜訊。這一次，他用燻黑的鋼鐵手指極其輕柔地捏住纖細的花莖——收起了那朵花，平生第一次接受，自己不需要為此寫出任何一條方程式。
+
+### 本章圖集
+
+| | | |
+| :--- | :--- | :--- |
+| **01．孤獨與短路**<br>[![孤獨與短路](../animations/cutscenes/03a-alone-and-short-circuit.webp)](../animations/cutscenes/03a-alone-and-short-circuit.webp)<br>兩道靈魂帶來的記憶互相衝撞，令 42 過載短路。 | **02．村民避讓**<br>[![村民避讓](../animations/cutscenes/03-the-village-steps-aside.png)](../animations/cutscenes/03-the-village-steps-aside.png)<br>42 獨自走過市集，村民因畏懼而讓出道路。 | **03．失明旅人**<br>[![失明旅人](../animations/cutscenes/03-wandering-blind-teacher.webp)](../animations/cutscenes/03-wandering-blind-teacher.webp)<br>一位失明旅人願意與 42 同行，教他留意瞄準器之外的世界。 |
+| **04．在橋上聽水**<br>[![在橋上聽水](../animations/cutscenes/03b-the-road-with-the-blind-teacher.png)](../animations/cutscenes/03b-the-road-with-the-blind-teacher.png)<br>兩人在石橋上停步，聽腳下的溪水流過。 | **05．規律與方程式**<br>[![規律與方程式](../animations/cutscenes/03c-patterns-and-equations.webp)](../animations/cutscenes/03c-patterns-and-equations.webp)<br>42 試著用算式解釋自己的感受。 | **06．留下一朵白花**<br>[![留下一朵白花](../animations/cutscenes/03d-keeping-the-white-flower.png)](../animations/cutscenes/03d-keeping-the-white-flower.png)<br>他留下一朵小白花，不再追問為什麼。 |
 
 ---
 
 ## 第四章 — 第一位摯友
 
-<img src="../animations/cutscenes/04a-days-with-first-friend.webp" alt="第四章 — 與第一位摯友共度的時光" width="820">
-
 正因失明旅人為他打開了觀看世界的方式，42 終於鼓起勇氣，讓另一個人走進自己的身邊。
 
 她成了他生命中**第一位真正的朋友**——在並肩走過的漫長路途、共度的靜謐營火與無須言語的夜晚裡，兩人之間的羈絆愈發深厚，**近乎戀人**。她沒有把他的沉默當作冷漠，也沒有把那具滿是傷痕的黑紅機體當作兇器。當他柔和的藍眼長久凝視著平凡事物時，她只是安靜陪伴；當胸口借來的記憶讓他迷茫時，她把他拉回當下。在短暫的一季裡，42 甚至以為自己終於不再孤單，也懷疑胸口幽藍核心裡那股微弱的暖意，或許真的已經長成屬於他自己的溫度。
-
-<img src="../animations/cutscenes/04-the-first-friend.webp" alt="第四章 — 她的離去" width="820">
 
 然而，**因為他**，她永遠離開了。
 
@@ -97,11 +105,16 @@
 
 她是落入了仍在追尋藍圖的神秘組織手中？是被與他核心相連的奧術粒子徹底改變？還是被迫化作了某種面目全非的存在，再也無法回頭？他走遍每一條曾同行的道路，一遍遍回放每一幀記憶直到系統過載，拼命想用規律與方程式解開她的消失，直到火花灼過領口，依然得不到任何答案。營火旁只剩一個空位，以及一個無法抹去的認知：正是因為靠近了自己，她才永遠失去了原本的人生。
 
+### 本章圖集
+
+| | | |
+| :--- | :--- | :--- |
+| **01．與摯友同行**<br>[![與摯友同行](../animations/cutscenes/04a-days-with-first-friend.webp)](../animations/cutscenes/04a-days-with-first-friend.webp)<br>漫長的路與安靜的夜晚，讓兩人漸漸親近。 | **02．回到當下**<br>[![回到當下](../animations/cutscenes/04c-anchored-in-the-present.png)](../animations/cutscenes/04c-anchored-in-the-present.png)<br>陌生的記憶讓 42 恍惚時，她在身旁等他回神。 | **03．空蕩的營火旁**<br>[![空蕩的營火旁](../animations/cutscenes/04-the-first-friend.webp)](../animations/cutscenes/04-the-first-friend.webp)<br>她消失了，營火旁只剩空位。 |
+| **04．尋找第一位摯友**<br>[![尋找第一位摯友](../animations/cutscenes/04b-searching-for-his-first-friend.png)](../animations/cutscenes/04b-searching-for-his-first-friend.png)<br>42 帶著她的圍巾沿路尋找。 | **05．重播她的記憶**<br>[![重播她的記憶](../animations/cutscenes/04-replaying-her-memory.png)](../animations/cutscenes/04-replaying-her-memory.png)<br>回到熄滅的營火旁，他反覆回想，依然找不到答案。 |   |
+
 ---
 
 ## 第五章 — 尋回並救出 13 號機
-
-<img src="../animations/cutscenes/05a-guided-by-two-souls.webp" alt="第五章 — 直面孤獨，雙魂指引" width="820">
 
 隨著她的消失，最後一點幻想也碎裂了。
 
@@ -113,19 +126,22 @@
 
 他直視了這份孤獨，接納了它，然後獨自踏進雨夜，走向高牆之內。
 
-<img src="../animations/cutscenes/05-breaking-unit-13-free.webp" alt="第五章 — 尋回並救出 13 號機" width="820">
-
 孤身潛入封鎖設施的 42，憑著純粹的意志一路硬闖。警報響起、守衛逼近之際，他的左手摺疊成平滑火砲，胸口藍光電纜燃起前所未有的刺眼光芒，一砲轟斷收容庫房的鎖扣，隨即擋在戴著枷鎖的砲貓身前硬扛火力。
 
 42 用赤裸的機械雙手生生掰開 13 號機身上的抑制夾具。就在藍色光學核心重新亮起的瞬間，這隻小小的無頭砲貓一躍而起，朝追兵身後的走廊噴出一道笨拙卻熾烈的火焰——照例在「想幫忙卻用錯方式」的風格裡順手燒焦了半道門框——接著緊緊跟在 42 腳邊衝破缺口。
 
 衝出高牆、淋著冰冷的夜雨，重獲自由的 13 號機安靜地用平滑的砲口輕輕碰了碰 42 的膝蓋。唯有先直面自己孤身一人的現實，他才終於救回了最古老的夥伴——從那一夜起，兩具機體再也不屬於任何實驗室、資助方或軍隊。
 
+### 本章圖集
+
+| | | |
+| :--- | :--- | :--- |
+| **01．雙魂的指引**<br>[![雙魂的指引](../animations/cutscenes/05a-guided-by-two-souls.webp)](../animations/cutscenes/05a-guided-by-two-souls.webp)<br>核心中的兩道靈魂引導 42 找到囚禁 13 號機的設施。 | **02．等待報廢的 13 號機**<br>[![等待報廢的 13 號機](../animations/cutscenes/05-unit-13-awaiting-scrap.png)](../animations/cutscenes/05-unit-13-awaiting-scrap.png)<br>在庫房裡，13 號機被抑制枷鎖固定，等待拆解報廢。 | **03．救出 13 號機**<br>[![救出 13 號機](../animations/cutscenes/05-breaking-unit-13-free.webp)](../animations/cutscenes/05-breaking-unit-13-free.webp)<br>42 獨自闖入設施，為 13 號機打開出路。<br>[觀看動畫：逃離設施動畫測試](../animations/clips/05-breaking-unit-13-free-wan22-test.mp4) |
+| **04．最後一道枷鎖**<br>[![最後一道枷鎖](../animations/cutscenes/05-the-last-clamp.png)](../animations/cutscenes/05-the-last-clamp.png)<br>42 跪在 13 號機身旁，拆掉最後一道束縛。 | **05．雨中的自由**<br>[![雨中的自由](../animations/cutscenes/05b-free-in-the-rain.png)](../animations/cutscenes/05b-free-in-the-rain.png)<br>逃出設施後，13 號機在雨中用砲管輕靠 42 的膝蓋。 |   |
+
 ---
 
 ## 第六章 — 隊伍與希望
-
-<img src="../animations/cutscenes/06-party-hope.webp" alt="第六章 — 隊伍與希望" width="820">
 
 與重獲自由的 13 號機再度並肩而行，42 繼續向前走去——背負著科學家在暗夜裡的低語、失明老師留下的話語、第一位摯友杳無音訊的空缺，以及那一夜直面孤獨後淬煉出的沉靜力量。
 
@@ -138,3 +154,10 @@
 當雨勢漸歇，信任終於勝過恐懼，他抬起機械手指扣開下顎兩側的卡榫，讓冰冷的黑紅面罩輕輕垂落在張開的手掌旁——在溫暖火光下露出科學家當年未完成的溫潤古銅色半張人臉，以及那雙靠自己學會看見世界的柔和藍眼。
 
 **她曾試圖變成機器，好讓悲傷再也無法觸及她；而他選擇成為人類——無論如何，也要繼續去感受。**
+
+### 本章圖集
+
+| | | |
+| :--- | :--- | :--- |
+| **01．雨夜的邀請**<br>[![雨夜的邀請](../animations/cutscenes/06-party-hope.webp)](../animations/cutscenes/06-party-hope.webp)<br>冒險隊招手相邀，42 用斗篷替 13 號機擋雨。 | **02．火堆旁的空位**<br>[![火堆旁的空位](../animations/cutscenes/06a-a-place-by-the-fire.png)](../animations/cutscenes/06a-a-place-by-the-fire.png)<br>眾人挪出位置，42 卸下面罩，讓 13 號機在身旁歇息。<br>[觀看動畫：42 卸下面罩](../animations/clips/mask-release-vox-machina.mp4) | **03．修理 13 號機**<br>[![修理 13 號機](../animations/cutscenes/06-mending-unit-13.png)](../animations/cutscenes/06-mending-unit-13.png)<br>火光旁，42 將護甲蓋裝回 13 號機的前腿。<br>[觀看動畫：營火旁的修理](../animations/clips/campfire-repair-13.mp4) |
+| **04．走向晨光**<br>[![走向晨光](../animations/cutscenes/06-walking-toward-morning.png)](../animations/cutscenes/06-walking-toward-morning.png)<br>天亮後，42 與 13 號機隨隊伍走進山谷。 |   |   |
