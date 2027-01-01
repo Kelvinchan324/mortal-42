@@ -8,6 +8,8 @@
 
 [Character designs](#character-designs) · [Animation pack](#animation--2d-vfx-production-pack) · [Repository structure](#repository-structure) · [Illustrated backstory](#illustrated-backstory)
 
+[Open the Campaign Console](https://mortal-42-campaign-console.pointyloom32.chatgpt.site)
+
 [![CHARACTER BIBLE](https://img.shields.io/badge/COMPLETE-CHARACTER%20BIBLE-DC2626?style=for-the-badge)](docs/character-bible.md)
 [![CHARACTER SUMMARY](https://img.shields.io/badge/SUMMARY-UNIT%2042%20%26%20UNIT%2013-EF4444?style=for-the-badge)](docs/character.md)
 [![STORY OUTLINE](https://img.shields.io/badge/STORY-BIRTH%20%E2%86%92%20HOPE-0EA5E9?style=for-the-badge)](docs/story.md)
@@ -74,7 +76,7 @@ The creative and engineering home for everything around **42** and his companion
 | [`data/character.json`](data/character.json) | Pretty-printed, machine-readable character data for apps & animations |
 | [`assets/reference/`](assets/reference/) | Settled high-resolution reference art sheets (`.webp`) |
 | [`animations/`](animations/) | Expressions, key poses, 2D VFX sheet, story color script & cited style guide ([`animations/README.md`](animations/README.md)) |
-| [`app/`](app/) | Interactive web companion / showcase app *(upcoming)* |
+| [`app/`](app/) | Campaign Console source for the character sheet, Artificer loadout, Unit 13 tracker, and session journal |
 | [`design/`](design/) | 3D modeling, rigging, and physical figure design files *(upcoming)* |
 
 ---
@@ -92,7 +94,7 @@ mortal-42/
 │   └── cutscenes/              Story illustrations
 ├── data/character.json          Structured character data
 ├── docs/                       Lore, design rules, and project plans
-├── app/                        Placeholder for the interactive showcase
+├── app/                        Campaign Console and local setup instructions
 └── design/                     Placeholder for 3D modeling and figure files
 ```
 
@@ -103,7 +105,7 @@ mortal-42/
 - **Character & Visual Bible:** Complete ([`docs/character-bible.md`](docs/character-bible.md) + 7 *Vox Machina*-style reference sheets)
 - **Story:** Full 6-chapter backstory prose complete in [`docs/character-bible.md`](docs/character-bible.md); campaign mysteries open (*what became of his first friend*, *the shadow organization*, *Collision Center secret*)
 - **Animations:** Active. See the [illustrated backstory](#illustrated-backstory), [production sheets and workflows](animations/README.md), and [breakout motion test](animations/clips/05-breaking-unit-13-free-wan22-test.mp4).
-- **Interactive App / Showcase:** Direction under selection (see [`docs/app-ideas.md`](docs/app-ideas.md))
+- **Campaign Console:** Private web app for managing 42 and recording play sessions. [Open the live app](https://mortal-42-campaign-console.pointyloom32.chatgpt.site) or [run it locally](app/README.md).
 - **3D Model / Figure:** Planned in `design/`
 
 ---
