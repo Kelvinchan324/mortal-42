@@ -190,7 +190,7 @@ Logic became his armor — yet even his own memories were no longer cleanly his.
 
 Everything changed when he met **a blind traveler** out beyond the scarred battlefields.
 
-Because the blind person could not see his terrifying black-and-red silhouette, his broken red targeting visor, or the unsettling half-human face beneath his mask, they never feared him — and never reduced him to a weapon. Instead, day by day along the quiet roads, this blind teacher taught 42 **how to truly see the world**. Not through rangefinders, threat assessments, or particle equations, but through the warmth of afternoon sun on metal plates, the cadence of wind through tall grass, the patience of listening without trying to solve everything, and the quiet beauty of fragile things that serve no tactical purpose at all. Before they parted ways, the blind teacher left 42 with one quiet truth that stayed etched in his memory long after his combat logs faded:
+Because the blind man could not see 42's terrifying black-and-red silhouette, his broken red targeting visor, or the unsettling half-human face beneath his mask, he never feared 42 — and never reduced him to a weapon. Instead, day by day along the quiet roads, this blind teacher taught 42 **how to truly see the world**. Not through rangefinders, threat assessments, or particle equations, but through the warmth of afternoon sun on metal plates, the cadence of wind through tall grass, the patience of listening without trying to solve everything, and the quiet beauty of fragile things that serve no tactical purpose at all. Before they parted ways, the blind teacher left 42 with one quiet truth that stayed etched in his memory long after his combat logs faded:
 
 > *"Seeing is believing, but sometimes the most real things in the world are the things we can't see."*
 
@@ -294,9 +294,9 @@ She tried to become a machine so grief could never reach her again. He chose to 
 
 > *「deta deta nein……deta deta nein……」*
 
-直到他在遠離戰火的旅途中，遇見了一位**失明的旅人**。
+直到他在遠離戰火的旅途中，遇見了一位**失明的男性旅人**。
 
-正因為對方看不見他駭人的黑紅輪廓、碎裂的紅光面罩，或是面具下那張未完成的無口半臉，這位失明的旅人從未畏懼他，也從未將他視作冰冷的武器。沿著安靜的鄉間小路，這位失明的老師日復一日地教會 42 **如何真正「看見」這個世界**——不是透過測距雷射、威脅評估或粒子公式，而是去感受午後陽光落在鐵甲上的微溫、風穿過長草時的節奏、不急著尋找解答的靜靜傾聽，以及那些毫無戰術價值卻依然珍貴的脆弱之美。臨別前，這位失明的旅人留給 42 一句話，長久地刻在他的記憶深處，甚至比任何戰鬥紀錄都更清晰：
+正因為他看不見 42 駭人的黑紅輪廓、碎裂的紅光面罩，或是面具下那張未完成的無口半臉，這位失明的老師從未畏懼 42，也從未將他視作冰冷的武器。沿著安靜的鄉間小路，他日復一日地教會 42 **如何真正「看見」這個世界**——不是透過測距雷射、威脅評估或粒子公式，而是去感受午後陽光落在鐵甲上的微溫、風穿過長草時的節奏、不急著尋找解答的靜靜傾聽，以及那些毫無戰術價值卻依然珍貴的脆弱之美。臨別前，他留給 42 一句話，長久地刻在 42 的記憶深處，甚至比任何戰鬥紀錄都更清晰：
 
 > *「眼見為憑，但世上最真實的東西，有時卻是我們看不見的。」*
 
