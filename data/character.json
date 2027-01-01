@@ -1,6 +1,6 @@
 {
   "class": "Artificer",
-  "concept": "Created for war, learning to be human by his own choice. Cannot understand emotions; logic is his armour.",
+  "concept": "Built by a grieving arcane particle-physics scientist trying to rebuild the man she loved, secretly funded by a shadowy organization for war. As she grew more robotic to escape grief, 42 grew more human by choice.",
   "face": {
     "maskHasBlueEye": false,
     "maskOff": "Part human-alike, darker warm tan, male, kind innocent blank, both eyes blue, no hair, no ears, no mouth; rest fully robotic",
@@ -34,15 +34,15 @@
     "designSettled": "2026-12-29"
   },
   "storyChapters": [
-    "Forge",
-    "War",
-    "Wandering",
-    "Party"
+    "The Birth",
+    "War & The Death of the Scientist",
+    "Wandering & The Blind Teacher",
+    "Party / Hope"
   ],
   "subclass": "Artillerist",
   "weapons": {
     "handCannon": "Hand transforms into cannon; heart cable must connect before firing; blue emotional energy, no ammo",
     "longGun": "Cyberpunk long rifle, matte black, red circuits, blue charge rail, holographic sight, no pepperbox",
-    "unit13": "Small mechanical cat Eldritch Cannon, no head/ears/face, cannon is the head, cable tail, small faded 13 on flank"
+    "unit13": "Small mechanical cat Eldritch Cannon, no head/ears/face, cannon is the head, cable tail, small faded 13 on flank; failed lab subject treated like an unlucky black cat but genuinely good inside in clumsy ways"
   }
 }

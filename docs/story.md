@@ -1,36 +1,27 @@
 # M.O.R.T.A.L.-42 and Unit 13 — Background Story (outline)
 
-Draft outline, 2026-12-29. Full prose still to be written/approved.
+Updated canon outline (2027-01-01). Full narrative prose lives in [`docs/character-bible.md`](character-bible.md#3-backstory--the-birth--war--wandering--hope).
 
-## Chapter 1 — Forge
+## Chapter 1 — The Birth
 
-42 is created for war, not to observe humans. In the same forge they build
-Unit 13, a small headless cannon-cat — 13, the unlucky number nobody wanted.
-Nobody claims either of them. They leave the factory together.
+A pioneering scientist in a D&D world studies a new frontier — arcane particle physics and precision engineering — alongside the man she loves, hoping to build something that makes the world better. One early failed prototype is **Unit 13**, stamped with an unlucky number and shunned like a black cat that brings misfortune, though on the inside it is genuinely good (just caring in clumsy, wrong ways).
 
-## Chapter 2 — War
+When her loved one dies, grief drives her to try building a clone/vessel of him. Short on funding, she accepts backing from a shadowy organization that secretly embeds a darker military weapons plot (`M.O.R.T.A.L.-42`) into the project without her knowledge. While building 42 alone in the quiet hours, she whispers stories to him; 42 listens and begins to feel human. As loss consumes her, **she becomes more and more robotic** to escape emotion — while **42 moves in the exact opposite direction**, quietly becoming more human.
 
-Artillerist at work: hand transforms into a cannon, cable pulled from his
-heart, shots charged with emotions he cannot name. Cyberpunk long gun.
-13 beside him — flamethrower, force ballista, protector. They do not
-abandon each other.
+## Chapter 2 — War & The Death of the Scientist
 
-## Chapter 3 — Wandering
+The organization's hidden agenda triggers war, pulling 42 and Unit 13 into battle as living artillery (hand transforming into a plain-barrel cannon tethered to his heart core, cyberpunk long gun, Unit 13 fighting beside him). When the truth surfaces amid the chaos of war, **the scientist dies — caused by 42 and Unit 13 themselves**. Battle-scarred and haunted by the loss of their creator, 42 and 13 walk away together, refusing to ever abandon each other.
 
-The war ends. The army disbands. Friends and lovers are gone; logic is all
-he has left. Contradictions short-circuit him: `deta deta nein`. Somewhere
-in the wandering he picks up a small white flower and keeps it, without
-knowing why.
+## Chapter 3 — Wandering & The Blind Teacher
+
+After the war ends, 42 and Unit 13 wander the outside world. People fear them, and those 42 tries to hold onto are lost; logic becomes his armor while paradoxes and grief trigger his short-circuit (`deta deta nein`). Along the road, he meets **a blind person** who cannot see his frightening combat chassis or unfinished face, and who teaches 42 how to truly *see* the world beyond targeting telemetry — leading him to notice and keep a small white flower without knowing why.
 
 ## Chapter 4 — Party / Hope
 
-An adventuring party invites him to sit with them. The mask comes off —
-released, falling beside his open hand. Half a human face, blue eyes, no
-mouth. He shows care through actions instead of words: repairing 13,
-standing between the party and danger, holding his cloak over 13 in the rain.
-Learning to be human is his own choice.
+An adventuring party invites 42 and Unit 13 to sit by their campfire in the evening rain. Carrying his creator's whispered stories and the blind teacher's way of seeing, 42 chooses hope — trying, by his own will, to be human. He shows care through actions instead of words: repairing 13, standing between the party and danger, holding his cloak over 13 in the rain, and finally releasing his mask to reveal his unfinished warm-tan half-face and soft blue eyes.
 
 ## Open next chapter
 
-- The first time he makes a friend, or
-- 13 breaks, and how he saves it.
+- **The shadow organization returns** (who funded the lab, what really happened the night the scientist died, and reclaiming her particle-physics legacy),
+- **The first time he truly makes a friend**, or
+- **Unit 13 breaks** (breaking the "black cat" curse), and how 42 saves it.

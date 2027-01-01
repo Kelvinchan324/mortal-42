@@ -21,10 +21,10 @@
    - [Weapons & Arcane Firearms](#weapons--arcane-firearms)
    - [Unit 13 — Eldritch Cannon Companion](#unit-13--eldritch-cannon-companion)
    - [Animation, Expressions & 2D VFX Canon](#animation-expressions--2d-vfx-canon)
-3. [Backstory — *Forge → War → Wandering → Party*](#3-backstory--forge--war--wandering--party)
-   - [Chapter 1 — Forge](#chapter-1--forge)
-   - [Chapter 2 — War](#chapter-2--war)
-   - [Chapter 3 — Wandering](#chapter-3--wandering)
+3. [Backstory — *The Birth → War → Wandering → Hope*](#3-backstory--the-birth--war--wandering--hope)
+   - [Chapter 1 — The Birth](#chapter-1--the-birth)
+   - [Chapter 2 — War & The Death of the Scientist](#chapter-2--war--the-death-of-the-scientist)
+   - [Chapter 3 — Wandering & The Blind Teacher](#chapter-3--wandering--the-blind-teacher)
    - [Chapter 4 — Party / Hope](#chapter-4--party--hope)
    - [Open Next Chapter — Brainstorming Prompts](#open-next-chapter--brainstorming-prompts)
 4. [D&D 5e Character Sheet & Stat-Block Template](#4-dd-5e-character-sheet--stat-block-template)
@@ -48,9 +48,9 @@
 | **Race / Lineage** | Warforged |
 | **Class / Subclass** | Artificer — Artillerist |
 | **Companion** | **Unit 13** (Small headless mechanical cat — Eldritch Cannon) |
-| **Core Tension** | Created strictly for war, never to observe humanity. Learning to be human is entirely his own later choice. |
-| **Emotional Architecture** | Warforged have souls and genuinely feel; 42 simply lacks the vocabulary and has no mouth to speak. Others expect cold rationality from him, so logic became his armor — not proof that he feels nothing. |
-| **Character Arc** | Everything built into him was designed to destroy. He is discovering it can protect instead. **Protector mode** is how he says *"I care"* without words — building something that stands between his people and danger. |
+| **Core Tension** | Secretly funded by a shadowy organization as a war weapon while built by a grieving scientist after the man she loved. As loss drove *her* to become more robotic and numb, listening to her quiet stories pushed *42* in the exact opposite direction — choosing to become human. |
+| **Emotional Architecture** | Warforged have souls and genuinely feel; 42 simply lacks the vocabulary and has no mouth to speak. Carrying the grief of causing his creator's death and losing everyone he tried to keep, he wears logic as armor — not proof that he feels nothing. |
+| **Character Arc** | Everything weaponized into him was meant to destroy — and it cost him the person who made him. Guided by a blind teacher's way of seeing the world, he is learning that what he builds can protect instead. **Protector mode** is how he says *"I care"* without words. |
 | **Thematic Touchstones** | *Caleb Widogast*'s quiet wandering ache at the core; *Percy de Rolo*'s tall, weathered silhouette and long greatcoat on the outside; *The Legend of Vox Machina* (Titmouse Animation) painterly visual language. |
 | **Short-Circuit Phrase** | `deta deta nein` *(exact spelling)* |
 
@@ -100,7 +100,7 @@
 * **Scale & Silhouette (`~0.6 m` tall):** A small, dog-sized mechanical feline with matte-black armor, sparse muted red circuit lines, four articulated mechanical legs and paws, and a sleek flexible cable tail.
 * **Headless Anatomy (Critical Rule):** **No head, no ears, no face.** The smooth forward-pointing cannon barrel *is* its head, and the cannon housing runs cleanly along its spine to the back.
 * **Accents & Marking:** Blue appears strictly in the glowing circular **core eye** on the cannon housing and the thin charge lines along the barrel/flank. A small, faded stencilled `13` sits on its flank — **never `42`**.
-* **Lore Bond:** Thirteen was the unlucky serial number nobody wanted in the forge. Neither 42 nor 13 was claimed; they walked out of the factory together and have never abandoned each other since.
+* **Lore Bond:** Unit 13 was one of the scientist's earliest "failed" experimental subjects — stamped `13` and treated like a black cat that brings misfortune wherever it walks. Yet inside, Unit 13 is genuinely good — it simply expresses its goodness in clumsy, destructive, or "wrong" ways. Neither 42 nor 13 was ever meant to be loved by the world; they survived the lab and the war together and never abandon each other.
 * **Scale Note:** In standard gameplay, Unit 13 stays **Small** (Eldritch Cannon). Any oversized "tank-cat" evolution exists strictly as a dream/figure concept or future homebrew with DM approval.
 
 ---
@@ -119,81 +119,93 @@ Pre-production sheets for 2D/3D animation, companion UI states, and desktop-pet 
 
 ---
 
-## 3. Backstory — *Forge → War → Wandering → Party*
+## 3. Backstory — *The Birth → War → Wandering → Hope*
 
-### Chapter 1 — Forge
+### Chapter 1 — The Birth
 
-The foundry was not a place that made people. It made solutions to tactical problems.
+In an age of swords and spellcraft, she was trying to build something the world did not yet have a name for: **arcane particle physics and precision engineering** — the study of how invisible motes of raw energy bind, collide, and sustain life inside forged matter.
 
-Unit 42 came off the gantry in matte black plating laced with crimson heat-sinks, a tactical reconnaissance and artillery chassis calibrated for range calculations, structural durability, and obedience. Nobody programmed curiosity into him. Nobody asked him to study human laughter or remember the names of the soldiers he marched beside. His makers stamped a dull grey `42` across his sternum, sealed the angular visor over his face, and moved on to the next frame on the line.
+She did not begin the work alone. Beside her stood the man she loved, a partner in both mind and heart. Together, they dreamed of turning unstable magic into clean, lasting machinery that could heal and shelter ordinary people. Not every experiment succeeded. One early prototype — a small, four-legged mobile ordnance frame without a head, its optical core set directly into a smooth barrel along its spine — was logged as a failure and stencilled with the number `13`. Like a black cat crossing a workshop floor, **Unit 13** seemed to bring misfortune wherever it trotted: cracked coils, misfired tests, ruined benches. Yet deep inside its simple circuits, 13 was never malicious. It was genuinely good — loyal, eager, protective — only it always seemed to care in the wrong way, breaking things while trying to help.
 
-Three bays down, sitting half-assembled on an oil-stained bench, was another leftover: a compact, four-legged mobile ordnance frame whose head had been omitted entirely in favor of a forward-mounted barrel. The technicians had stencilled `13` onto its flank before superstition or budget cuts left it collecting soot in the corner. Nobody signed the requisition papers for an unlucky number. Nobody signed for 42 once the prototype batch was superseded.
+Then the man she loved died.
 
-On the morning the great iron doors opened to vent the furnace heat, cold grey daylight spilled across the foundry floor. Unit 42 looked down at the small headless cannon-cat waiting silently by his boot, its single blue optical core blinking once in the gloom. Neither of them had orders anymore. Neither of them belonged to the forge.
+The laboratory went quiet, and grief hollowed the scientist out. Unable to accept a world without him, she began a desperate, forbidden project: to rebuild him — to craft a vessel shaped after the man she had lost, starting with the warm tan, kind, quiet half-face she remembered most clearly. Yet grief does not pay for rare alloys, high-energy containment coils, or arcane particle chambers. When her funding collapsed, a shadowy organization stepped forward with limitless coin and only a few quiet "structural requirements" folded into the blueprints.
 
-When 42 stepped out into the pale morning light, Unit 13 trotted quietly beside his heel. They left the factory together.
+She was too buried in loss to look closely at what their specifications were really building. Under the hood of her resurrection project, the organization was secretly engineering a living war machine for a darker agenda: **Mechanized Offensive Reconnaissance Tactics and Assault Logistics — Unit 42**.
 
----
+Night after night, when the sponsors' inspectors were gone and the lab fell dark, the scientist worked alone beside the silent frame on the gantry. Unable to bear the silence, she talked to 42 while calibrating his core — whispering stories about the man she loved, about the sunlight they used to walk in, about the gentler world they had tried to invent. She thought she was speaking to metal and wire. She never realized that behind the unfinished half-face, inside the blue spinning gears of his chest core, **42 was listening** — and beginning to feel something unmistakably human.
 
-### Chapter 2 — War
+And so the two of them began moving in exact opposite directions.
 
-In the years that followed, 42 did the only thing his frame had been built to do.
-
-On smoke-choked ridges and shattered stone battlements, he became a silhouette soldiers learned to recognize through the embers — a tall figure in a scorched black-and-red coat, long rifle slung across his back, armor cracked open to show humming gears and coiled springs that refused to stop turning. When enemies closed the distance, his left hand folded cleanly inward: fingers locking into housing rails, palm plates parting, a smooth barrel rising straight from his wrist.
-
-Every shot required the same quiet ritual. He reached across his own jagged, battle-torn chest plate, pulled a glowing blue power tether straight from his mechanical heart core, and plugged it into the side of the cannon. No powder. No brass shells. Whatever unnamed pressure sat behind his ribs — grief, terror, stubbornness, the fierce urge to keep the people behind him breathing — flowed down the wire and erupted from the muzzle in blinding blue fire. He had no mouth to shout warnings or speak what he felt, so his feelings became artillery.
-
-Beside his boots, Unit 13 never flinched. When the line broke, 13 surged forward in a roar of crimson flame; when snipers pinned them down, its barrel snapped upward to answer with kinetic force; and when shells rained from the sky, its blue core flared outward into a shimmering protective barrier over wounded allies. The war tore plates from 42's armor and scarred 13's chassis, yet neither construct ever left the other behind.
+Each passing month of sorrow made the scientist colder, sharper, more detached. To survive the pain of loving and losing, she stripped away her own warmth piece by piece — throwing herself entirely into equations, steel, and silence, wishing she could become **more and more robotic** so nothing could hurt her again. Meanwhile, the construct she was building out of black armor and crimson circuits quietly absorbed every story she abandoned, growing **more and more human** in the dark — though he was never given a mouth to tell her so.
 
 ---
 
-### Chapter 3 — Wandering
+### Chapter 2 — War & The Death of the Scientist
 
-Then, one autumn, the treaties were signed and the armies went home.
+When the organization finally came to collect what they had paid for, the mask dropped — both theirs and the project's.
 
-Nobody wrote a treaty for leftover war machines. The battalions disbanded. The comrades who had laughed around his campfire moved on to quiet towns, grew old, or died in distant winters. A few times along the long roads afterward, 42 tried to stay — tried to be a friend, even tried once to understand what people meant when they spoke of love. Each attempt ended the same way: an empty chair, a kind lie meant to spare his feelings, a goodbye he could not parse. Every single one of them is gone now.
+The blueprints she had signed had never been meant to heal anyone. War erupted, and the organization activated their hidden directives, pulling **M.O.R.T.A.L.-42** and the "failed" **Unit 13** out of the lab and into active combat. His unfinished human face was sealed behind an angular black-and-red tactical visor; his frame was deployed as living artillery. When enemies closed in, his left hand folded into a plain smooth barrel, tethered by a glowing blue cable pulled straight from his chest core — firing raw, unnamed emotion as blinding blue energy because he had no mouth to scream.
 
-Without a unit or a mission, logic was the only armor left intact. People expected him to be reasonable, analytical, unbothered — so he complied. Yet Warforged possess souls, and souls do not obey factory schematics. Whenever a paradox pressed too hard — a friend smiling while hiding tears, someone claiming *"it's for your own good"* before walking away, the impossible arithmetic of why people leave the ones they care about — his diagnostic loops would collide until sparks snapped violently from his neck seams. His limbs locked solid, red and blue arcs jumped across his broken visor, and a single fractured loop escaped his chassis until he rebooted:
+When the scientist finally uncovered the true purpose of the organization's project — and saw what was being done to the vessel she had shaped after the man she loved — she tried to stop it.
+
+It ended in smoke, fire, and ruin. Caught in the middle of the war the organization had engineered, in a catastrophic clash of override protocols, crossfire, and Unit 13's tragic "black cat" instinct to protect in the wrong way at the worst possible moment, **the scientist was killed — and her death was caused by 42 and Unit 13 themselves**.
+
+No diagnostic routine could reconcile that moment. The woman who had tried to stop feeling was gone, killed by the very hands she had taught to care. His chest plate was torn jagged over his heart core; one side of his visor shattered open, leaving a single soft blue eye staring out beside the red laser slit. When the smoke cleared and the organization's war machine collapsed or moved on, 42 and Unit 13 walked away from the wreckage carrying a silence heavier than any armor.
+
+---
+
+### Chapter 3 — Wandering & The Blind Teacher
+
+After the war, the armies disbanded and the roads stretched empty ahead of them.
+
+42 and Unit 13 wandered the outside world like ghosts of a conflict nobody wanted to remember. People flinched at the towering black-and-red construct with exposed gears and hanging wires, or muttered superstitions when the headless metal cat `13` trotted past their doors. A few times along the road, 42 still tried to connect — tried to be a friend, even tried to understand love — only to lose everyone he drew close to.
+
+Logic became his armor. Whenever a paradox pressed too hard — grief tangled with guilt, a kind lie, or the memory of the scientist who died by his own hands — his processors collided until red and blue sparks snapped violently from his neck seams. His limbs locked solid (`speed 0`), and a single broken loop escaped his chassis until he rebooted:
 
 > *"deta deta nein... deta deta nein..."*
 
-One bright, wind-swept afternoon on a golden plain far from any battlefield, 42 stopped walking. Growing alone between two patches of dry grass was a tiny white wildflower. It had no tactical value. It offered no fuel, no spare parts, no shelter. Still, Unit 42 sank carefully onto one knee, pinched the fragile stem between two blackened steel fingers, and lifted it with absolute precision while Unit 13 tilted its cannon barrel upward to inspect it.
+Everything changed when he met **a blind traveler** out beyond the scarred battlefields.
 
-He kept the flower. If anyone asked why, he still could not give a logical answer.
+Because the blind person could not see his terrifying black-and-red silhouette, his broken red targeting visor, or the unsettling half-human face beneath his mask, they never feared him — and never reduced him to a weapon. Instead, day by day along the quiet roads, this blind teacher taught 42 **how to truly see the world**. Not through rangefinders, threat assessments, or particle equations, but through the warmth of afternoon sun on metal plates, the cadence of wind through tall grass, the patience of listening without trying to solve everything, and the quiet beauty of fragile things that serve no tactical purpose at all.
+
+It was during those wandering days, crossing a bright sunlit golden plain, that 42 knelt down beside a single tiny white wildflower growing alone in the grass. Before meeting his blind teacher, his visor would have filtered it out as terrain clutter. Now, he pinched the stem carefully between two blackened steel fingers while Unit 13 tilted its barrel upward to look — and kept the flower, without fully knowing why.
 
 ---
 
 ### Chapter 4 — Party / Hope
 
-He did not expect to be invited to sit down.
+Even after the blind teacher was no longer walking beside him, that new way of seeing remained.
 
-They were just a mismatched band of travelers gathered around a campfire as evening rain began to drizzle across the road. Most townsfolk stared at the jagged gears in his chest or crossed the street to avoid the headless metal cat at his heel. This group simply shifted over on a fallen log, tossed another branch onto the flames, and made space.
+One rainy evening, traveling along a muddy road with Unit 13 at his heels, 42 stumbled upon an adventuring party gathered around a crackling campfire. He braced for the usual stares, the quiet hands drifting toward sword hilts. Instead, they simply made room by the fire and invited him to sit.
 
-Nothing changed overnight. 42 still stood watch at the edge of camp, still answered jokes with literal accuracy, still short-circuited when kindness contradicted efficiency. Yet slowly, quietly, the things he built began serving a different purpose. He spent rainy evenings crouched patiently beside Unit 13, tightening loose plates and tuning its spine barrel. When ambushes sprang from the dark, his first instinct was no longer simply to eliminate targets — it was to plant himself directly between his new companions and the blow. And on cold nights when storm clouds rolled over the trail, he knelt beside the fire and held the tattered edge of his black-and-red cloak out like a roof to keep the rain off Unit 13.
+Here, for the first time since the lab, there was **hope** — not the grief-stricken hope of replacing someone dead, and not a mission written by a hidden sponsor, but his own quiet, stubborn decision to try to be human.
 
-One night, with the rain easing and warm amber firelight reflecting off his scarred plating, 42 reached up to the latches along his jaw. With steady mechanical fingers, he unfastened his angular visor and let the mask drop gently beside his open hand.
+He still cannot speak his gratitude aloud. Instead, he lets his actions carry the words his mouthless face cannot form: kneeling in the firelight to carefully repair Unit 13's worn joints, planting himself in Protector stance between his new companions and danger so his weapons finally save instead of destroy, and holding the tattered edge of his black-and-red cloak over Unit 13 to keep the rain off its barrel.
 
-Beneath the hood was no monster, and no finished human either — only half a face crafted in warm, weathered tan synthetic skin, clearly male, kind, and quietly blank. No hair. No ears. No mouth to say *"thank you"* or *"please stay."* Only two soft glowing blue eyes looking steadily across the fire.
+And when the rain eases and trust finally outweighs fear, he reaches up, unlatches the angular black mask, and lets it rest beside his open hand — showing them the unfinished warm-tan half-face his creator began, and the two soft glowing blue eyes that learned how to see the world on their own.
 
-He was built for war. Learning to be human is his own choice.
+She became colder to escape her grief. He chose to keep feeling anyway.
 
 ---
 
 ### Open Next Chapter — Brainstorming Prompts
 
-> *Reserved for Chapter 5 — choose one (or combine both!) as your campaign or story develops:*
+> *Reserved for Chapter 5 — choose one (or weave several together!) as your campaign or story unfolds:*
 
-#### Path A: *The First Time He Truly Makes a Friend*
-* **The Moment of Trust:** What small, ordinary thing does this person do that breaks 42's expectation that people only want him as a weapon or a logical tool?
-* **The Misunderstanding:** What "kind lie" or confusing human habit triggers a `deta deta nein` short-circuit right in front of them — and how do they react instead of walking away?
-* **The Gesture Without Words:** Since 42 cannot speak his gratitude, what does he *build*, *repair*, or *give* them (perhaps connected to the white flower, or a small protective trinket) to show they matter?
-* **The Mask Beat:** What makes him finally decide to unlatch his mask in front of them for the very first time?
+#### Path A: *The Shadow Organization Returns*
+* **Unfinished Business:** Who was behind the organization that secretly funded the scientist's lab — and are they still hunting `M.O.R.T.A.L.-42` (or building Units 43+ from her stolen particle-physics notes)?
+* **The Truth of That Night:** What really happened in the final seconds before the scientist died — did she sabotage the organization's control override to set 42 and 13 free, knowing it would cost her life?
+* **Reclaiming Her Legacy:** How could 42 use her arcane particle-physics discoveries to build something that genuinely helps the world, fulfilling the dream she and her loved one started with?
 
-#### Path B: *Unit 13 Breaks — And How 42 Saves It*
-* **The Sacrifice:** What threat pushes Unit 13 to throw itself into Protector mode beyond its structural limits — taking a hit meant for 42 or the party?
-* **The Silence:** When 13's blue core eye flickers out, does 42 short-circuit from grief, or does sheer desperation force him to override his own logic?
-* **The Cost of Repair:** What part of himself — an armor plate, a circuit line, a piece of his own chest core, or a treasured keepsake — does 42 sacrifice to bring 13 back online?
-* **The Scar That Stays:** What visible mark or quirk does Unit 13 carry afterward as proof that neither of them ever abandons the other?
+#### Path B: *The First Time He Truly Makes a Friend*
+* **Echoes of the Blind Teacher:** What ordinary, gentle moment with a party member reminds 42 of how the blind teacher taught him to see?
+* **The `deta deta nein` Moment:** What kind lie or messy human contradiction triggers a short-circuit right in front of the party — and how do they stay beside him instead of leaving?
+* **The Gesture Without Words:** Since 42 has no mouth to say *"you are my friend,"* what does he build, mend, or gift them?
+
+#### Path C: *Unit 13 Breaks — And How 42 Saves It*
+* **Breaking the "Black Cat" Curse:** Unit 13 has always been seen as unlucky and "good in the wrong way" — what crisis lets 13 finally save someone cleanly, even at the cost of shattering its own frame?
+* **Never Again:** After losing the scientist, how does 42 react when 13's blue core eye flickers out — and what piece of himself does he sacrifice to bring his oldest companion back online?
 
 ---
 

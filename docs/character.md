@@ -10,19 +10,24 @@ and war-focused; the short form is the human meaning he chose for himself.
 
 ## Concept
 
-Created for war, not to observe humans. Learning to be human is his own later
-choice, not his factory purpose. He wants to learn to be human but cannot
-understand emotions. He has tried to make friends and lovers before; they are
-all gone. He is forced to be very reasonable and logical because of his race —
-logic is his armour, not proof he feels nothing. Warforged have souls and can
-feel; he lacks the vocabulary, and others expect rationality from him.
+Secretly funded by a shadowy organization as a war weapon while crafted by a
+grieving arcane particle-physics scientist trying to rebuild the man she loved.
+While nobody was around, she whispered stories to him — and as loss pushed *her*
+to become colder and more robotic to avoid pain, **42 moved in the exact
+opposite direction**, quietly feeling human. Learning to be human is his own
+choice, never the organization's war purpose. He wants to learn to be human but
+struggles to understand emotions; after the scientist's tragic death (caused by
+42 and 13 during the war) and losing others he tried to keep, logic became his
+armour — not proof he feels nothing. Warforged have souls and can feel; he
+lacks the vocabulary and a mouth, and a blind traveler during his wandering
+years taught him how to truly see the world.
 
 Inspiration: Caleb Widogast's wandering feeling at the core; Percy de Rolo's
 long greatcoat on the outside.
 
-His arc: what he builds was made to destroy. He is learning it can protect.
-Protector mode is how he shows care — he cannot say it, so he builds
-something that stands between his people and danger.
+His arc: what he was weaponized to do destroyed the person who made him. He is
+learning it can protect instead. Protector mode is how he shows care — he
+cannot say it, so he builds something that stands between his people and danger.
 
 ## Overthink short-circuit (homebrew, needs DM approval)
 
@@ -92,8 +97,10 @@ A small mechanical cat, dog-sized, matte black armour with muted red circuit
 lines, four elegant mechanical legs and paws, cable tail. **No head, no ears,
 no face** — the cannon barrel points forward as the head, and the cannon body
 runs along the spine to the back. Blue only in the core eye on the cannon
-housing and the charge lines. Small faded `13` stencilled on the flank —
-never 42. 13 is the unlucky number nobody wanted; they left the forge together.
+housing and the charge lines. Small faded `13` stencilled on the flank — never 42. One of the scientist's
+early failed subjects, shunned like an unlucky black cat that brings
+misfortune — yet genuinely good on the inside, only caring in clumsy, wrong
+ways. They survived the lab and the war together.
 
 In game 13 stays Small (Eldritch Cannon rules); the huge tank-cat version is
 a dream/figure form only, or homebrew with DM approval.
