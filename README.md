@@ -6,7 +6,8 @@
 
 *A Warforged Artillerist created for war, now learning to be human — pulling a cable from his heart core to fire the emotions he has no mouth to speak.*
 
-[![CHARACTER BIBLE](https://img.shields.io/badge/CHARACTER-UNIT%2042%20%26%20UNIT%2013-EF4444?style=for-the-badge)](docs/character.md)
+[![CHARACTER BIBLE](https://img.shields.io/badge/COMPLETE-CHARACTER%20BIBLE-DC2626?style=for-the-badge)](docs/character-bible.md)
+[![CHARACTER SUMMARY](https://img.shields.io/badge/SUMMARY-UNIT%2042%20%26%20UNIT%2013-EF4444?style=for-the-badge)](docs/character.md)
 [![STORY OUTLINE](https://img.shields.io/badge/STORY-FORGE%20%E2%86%92%20PARTY-0EA5E9?style=for-the-badge)](docs/story.md)
 [![DESIGN RULES](https://img.shields.io/badge/VISUAL%20BIBLE-DESIGN%20RULES-1E293B?style=for-the-badge)](docs/design-rules.md)
 <br/>
@@ -64,7 +65,8 @@ The creative and engineering home for everything around **42** and his companion
 
 | Path | Role |
 | :--- | :--- |
-| [`docs/character.md`](docs/character.md) | Who 42 and 13 are: concept, appearance, weapons, and homebrew *Overthink Short-Circuit* mechanic |
+| [`docs/character-bible.md`](docs/character-bible.md) | **Complete Character Bible** — settled visual canon, polished Chapters 1–4 prose, open Chapter 5 prompts, D&D 5e sheet template & homebrew rules |
+| [`docs/character.md`](docs/character.md) | Concise reference notes: concept, appearance, weapons, and homebrew *Overthink Short-Circuit* mechanic |
 | [`docs/story.md`](docs/story.md) | Background story arc: **Forge → War → Wandering → Party / Hope** |
 | [`docs/design-rules.md`](docs/design-rules.md) | Settled visual canon — strict palette, anatomy, weapon, and text rules |
 | [`docs/app-ideas.md`](docs/app-ideas.md) | Software, interactive web app, desktop pet, and game directions |
@@ -78,8 +80,8 @@ The creative and engineering home for everything around **42** and his companion
 
 ## Project Status
 
-- **Character & Visual Bible:** Settled (2026-12-29)
-- **Story:** Outline drafted — next chapter open (*first friend*, or *Unit 13 breaks*)
+- **Character & Visual Bible:** Complete ([`docs/character-bible.md`](docs/character-bible.md) + 7 *Vox Machina*-style reference sheets)
+- **Story:** Chapters 1–4 written in full prose inside [`docs/character-bible.md`](docs/character-bible.md); Chapter 5 prompts open (*first friend*, or *Unit 13 breaks*)
 - **Animations:** Pre-production pack staged in [`animations/`](animations/) (expressions, key poses, 2D VFX guide, color script & cited *Vox Machina* FX references)
 - **Interactive App / Showcase:** Direction under selection (see [`docs/app-ideas.md`](docs/app-ideas.md))
 - **3D Model / Figure:** Planned in `design/`
