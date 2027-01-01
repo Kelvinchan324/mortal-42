@@ -93,6 +93,23 @@ First local GPU animation tests generated directly from the *Vox Machina*-style 
   * **Workflow JSON:** [`comfyui-workflows/mortal-42-wan22-ti2v-5b-i2v.json`](comfyui-workflows/mortal-42-wan22-ti2v-5b-i2v.json)
   * **Result:** Living-painting end-credits animation preserving 42's armor, red visor + single blue eye, plain arm cannon, glowing blue heart tether, and headless Unit 13 with animated storm rain, plasma glow, and 2D flames.
 
+### Scene Clips (2027-01-01)
+
+Four 12-second scene clips generated from the settled reference art, in cinematic and Vox Machina-inspired 2D versions where available. Anchor keyframe drawings are in [`anchors/`](anchors/).
+
+* **Heart-cable firing** — 42 pulls the cable from his blue heart core, connects it to his forearm, his hand transforms into a plain cannon, and he fires the emotions he has no mouth to speak.
+  * Cinematic: [`clips/heart-cable-firing.mp4`](clips/heart-cable-firing.mp4)
+  * Vox Machina 2D style: [`clips/heart-cable-firing-vox-machina.mp4`](clips/heart-cable-firing-vox-machina.mp4) · anchor [`anchors/heart-cable-firing-vox-anchor.webp`](anchors/heart-cable-firing-vox-anchor.webp)
+* **Mask release** — 42 hesitates, releases the mask and lets it fall, revealing his partly human-alike face: both eyes blue, no mouth, no hair, no ears.
+  * Cinematic: [`clips/mask-release.mp4`](clips/mask-release.mp4) · anchors [`anchors/mask-release-start.webp`](anchors/mask-release-start.webp), [`anchors/mask-release-end.webp`](anchors/mask-release-end.webp)
+  * Vox Machina 2D style: [`clips/mask-release-vox-machina.mp4`](clips/mask-release-vox-machina.mp4) · anchors [`anchors/mask-release-vox-start.webp`](anchors/mask-release-vox-start.webp), [`anchors/mask-release-vox-end.webp`](anchors/mask-release-vox-end.webp)
+* **Dawn ruins walk** — 42 and Unit 13 walk side by side through war ruins toward sunrise.
+  * Cinematic: [`clips/unit13-dawn-ruins-walk.mp4`](clips/unit13-dawn-ruins-walk.mp4)
+  * Vox Machina 2D anchor (clip pending): [`anchors/dawn-ruins-walk-vox-anchor.webp`](anchors/dawn-ruins-walk-vox-anchor.webp)
+* **Campfire repair** — mask off, 42 repairs Unit 13's leg beside a campfire and rests his hand on its back.
+  * Cinematic: [`clips/campfire-repair-13.mp4`](clips/campfire-repair-13.mp4) · anchor [`anchors/campfire-repair-anchor.webp`](anchors/campfire-repair-anchor.webp)
+  * Vox Machina 2D anchor (clip pending): [`anchors/campfire-repair-vox-anchor.webp`](anchors/campfire-repair-vox-anchor.webp)
+
 ---
 
 ## Style & 2D VFX References (Citations)
