@@ -175,7 +175,9 @@ Because the blind person could not see his terrifying black-and-red silhouette, 
 
 > *"Seeing is believing, but sometimes the most real things in the world are the things we can't see."*
 
-It was during those wandering days, crossing a bright sunlit golden plain, that 42 knelt down beside a single tiny white wildflower growing alone in the grass. Before meeting his blind teacher, his visor would have filtered it out as terrain clutter. Now, he pinched the stem carefully between two blackened steel fingers while Unit 13 tilted its barrel upward to look — and kept the flower, without fully knowing why.
+Deep inside his glowing blue core, 42 actually **felt** the answer to those words. Yet out of habit — shaped by his factory diagnostics and the scientist's particle-physics notes echoing in his memory — he tried to translate what he felt into **patterns and equations**, chasing formulas to prove and explain it. Every calculation stalled halfway; no matter how cleanly he mapped the variables, he could not get very far. Some truths refused to be solved.
+
+It was during those wandering days, crossing a bright sunlit golden plain, that 42 knelt down beside a single tiny white wildflower growing alone in the grass. Before meeting his blind teacher, his visor would have filtered it out as terrain clutter. Now, he pinched the stem carefully between two blackened steel fingers while Unit 13 tilted its barrel upward to look — and kept the flower, accepting for once that he did not have an equation for why.
 
 ---
 
