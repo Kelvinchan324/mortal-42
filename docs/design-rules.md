@@ -30,7 +30,7 @@ superseded.
   emotional energy.
 - Long gun: cyberpunk, matte black, red circuit lines, blue charge rail,
   holographic sight. No wood, no pepperbox.
-- Unit 13: small mechanical cat, **no head/ears/face**, cannon barrel is the
+- Unit 13: small mechanical cat, **no head, ears, face, teeth, or tusks**. The cannon barrel is the
   head, cannon body along the spine, cable tail, blue core eye only,
   small faded `13` on the flank. Never numbered 42.
 
