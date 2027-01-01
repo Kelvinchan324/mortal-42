@@ -71,6 +71,17 @@ Lighting, atmosphere, and 5-swatch color-key roadmap matching the full 6-chapter
 
 ---
 
+## Motion Tests & Local ComfyUI Workflows
+
+First local GPU animation tests generated directly from the *Vox Machina*-style cutscenes using ComfyUI Desktop (RTX 5060 Ti 16 GB):
+
+* **Clip 01 — Chapter 5 Breakout Motion Test:** [`clips/05-breaking-unit-13-free-wan22-test.mp4`](clips/05-breaking-unit-13-free-wan22-test.mp4)
+  * **Pipeline:** Local ComfyUI + `ComfyUI-GGUF` + `ComfyUI-VideoHelperSuite` running `Wan2.2-TI2V-5B-Q6_K.gguf` (`1280×704`, 81 frames @ 24fps, 20 steps, `uni_pc`, shift `8.0`)
+  * **Workflow JSON:** [`comfyui-workflows/mortal-42-wan22-ti2v-5b-i2v.json`](comfyui-workflows/mortal-42-wan22-ti2v-5b-i2v.json)
+  * **Result:** Living-painting end-credits animation preserving 42's armor, red visor + single blue eye, plain arm cannon, glowing blue heart tether, and headless Unit 13 with animated storm rain, plasma glow, and 2D flames.
+
+---
+
 ## Style & 2D VFX References (Citations)
 
 The painterly lighting, color-script composition, and hand-drawn 2D animation FX language used across [`assets/reference/`](../assets/reference/) and `animations/` draw stylistic inspiration from the production artists of ***The Legend of Vox Machina*** (Titmouse Animation / Critical Role / Amazon Prime Video).

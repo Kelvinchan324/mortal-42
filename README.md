@@ -84,7 +84,7 @@ The creative and engineering home for everything around **42** and his companion
 
 - **Character & Visual Bible:** Complete ([`docs/character-bible.md`](docs/character-bible.md) + 7 *Vox Machina*-style reference sheets)
 - **Story:** Full 6-chapter backstory prose complete in [`docs/character-bible.md`](docs/character-bible.md); campaign mysteries open (*what became of his first friend*, *the shadow organization*, *Collision Center secret*)
-- **Animations:** Pre-production pack staged in [`animations/`](animations/) (expressions, key poses, 2D VFX guide, 6-chapter color script, 6 standalone 16:9 cutscenes & cited *Vox Machina* FX references)
+- **Animations:** Active — pre-production pack, 6-chapter cutscenes, local ComfyUI Wan 2.2 workflow, and first rendered motion test clip ([`animations/clips/05-breaking-unit-13-free-wan22-test.mp4`](animations/clips/05-breaking-unit-13-free-wan22-test.mp4)) staged in [`animations/`](animations/)
 - **Interactive App / Showcase:** Direction under selection (see [`docs/app-ideas.md`](docs/app-ideas.md))
 - **3D Model / Figure:** Planned in `design/`
 
