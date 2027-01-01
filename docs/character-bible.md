@@ -21,12 +21,12 @@
    - [Weapons & Arcane Firearms](#weapons--arcane-firearms)
    - [Unit 13 — Eldritch Cannon Companion](#unit-13--eldritch-cannon-companion)
    - [Animation, Expressions & 2D VFX Canon](#animation-expressions--2d-vfx-canon)
-3. [Backstory — *The Birth → War → Wandering → Loss → Breaking 13 → Hope*](#3-backstory--the-birth--war--wandering--loss--breaking-13--hope)
+3. [Backstory — *The Birth → War → Breaking 13 Free → Wandering → Loss → Hope*](#3-backstory--the-birth--war--breaking-13-free--wandering--loss--hope)
    - [Chapter 1 — The Birth](#chapter-1--the-birth)
    - [Chapter 2 — War & The Death of the Scientist](#chapter-2--war--the-death-of-the-scientist)
-   - [Chapter 3 — Wandering & The Blind Teacher](#chapter-3--wandering--the-blind-teacher)
-   - [Chapter 4 — The First Friend (Gone, Not Dead)](#chapter-4--the-first-friend-gone-not-dead)
-   - [Chapter 5 — The Night 42 Broke Unit 13](#chapter-5--the-night-42-broke-unit-13)
+   - [Chapter 3 — Breaking Unit 13 Free](#chapter-3--breaking-unit-13-free)
+   - [Chapter 4 — Wandering & The Blind Teacher](#chapter-4--wandering--the-blind-teacher)
+   - [Chapter 5 — The First Friend (Gone, Not Dead)](#chapter-5--the-first-friend-gone-not-dead)
    - [Chapter 6 — Party / Hope](#chapter-6--party--hope)
    - [背景故事（繁體中文版）](#背景故事繁體中文版)
    - [Open Mysteries & Campaign Hooks](#open-mysteries--campaign-hooks)
@@ -122,7 +122,7 @@ Pre-production sheets for 2D/3D animation, companion UI states, and desktop-pet 
 
 ---
 
-## 3. Backstory — *The Birth → War → Wandering → Loss → Breaking 13 → Hope*
+## 3. Backstory — *The Birth → War → Breaking 13 Free → Wandering → Loss → Hope*
 
 ### Chapter 1 — The Birth
 
@@ -158,15 +158,31 @@ When the scientist finally uncovered the true purpose of the organization's proj
 
 It ended in smoke, fire, and ruin. Caught in the middle of the war the organization had engineered, in a catastrophic clash of override protocols, crossfire, and Unit 13's tragic "black cat" instinct to protect in the wrong way at the worst possible moment, **the scientist was killed — and her death was caused by 42 and Unit 13 themselves**.
 
-No diagnostic routine could reconcile that moment. As his chest armor tore jaggedly open over the exposed gears and springs, the glowing blue core flared — pulling in a final, splintered **fragment of the scientist's own soul** alongside the man she had died trying to reach. One side of 42's visor shattered open, leaving a single soft blue eye staring out beside the red laser slit. When the smoke cleared and the organization's war machine collapsed or moved on, 42 and Unit 13 walked away from the wreckage carrying both of them inside his chest — and a silence heavier than any armor.
+No diagnostic routine could reconcile that moment. As his chest armor tore jaggedly open over the exposed gears and springs, the glowing blue core flared — pulling in a final, splintered **fragment of the scientist's own soul** alongside the man she had died trying to reach. One side of 42's visor shattered open, leaving a single soft blue eye staring out beside the red laser slit. When the smoke cleared and the guns finally went quiet, the war was over — but the organization was not done erasing its tracks.
 
 ---
 
-### Chapter 3 — Wandering & The Blind Teacher
+### Chapter 3 — Breaking Unit 13 Free
 
-After the war, the armies disbanded and the roads stretched empty ahead of them.
+When the treaties were signed and the armies disbanded, nobody wanted witnesses left from a covert weapons project.
 
-42 and Unit 13 wandered the outside world like ghosts of a conflict nobody wanted to remember. People flinched at the towering black-and-red construct with exposed gears and hanging wires, or muttered superstitions when the headless metal cat `13` trotted past their doors. A few times along the road, 42 still tried to connect — tried to be a friend, even tried to understand love — only to lose everyone he drew close to.
+In the chaos after the final battle, the organization's surviving handlers rounded up their remaining ordnance for lockdown and disposal. **Unit 13** — always written off as a defective, unlucky "black cat" prototype — was clamped into a darkened containment bay, its spine barrel bound in heavy suppression shackles, tagged for decommissioning and scrap.
+
+42 had already slipped clear of their leash into the ruins outside. Every logical calculation told him to keep walking: his own armor was cracked open, wires hung loose from his limbs, his chest core pulsed unevenly beneath jagged steel, and returning to a guarded facility offered terrible odds of survival.
+
+He went back anyway.
+
+Guided by the quiet ache inside his glowing blue core — the scientist's lingering care and her loved one's stubborn refusal to abandon anyone — 42 infiltrated the lockdown bay under cover of rain and darkness. When security wards snapped shut and enforcers closed in, his left hand folded into its smooth barrel, blue heart-core tether burning bright as he blasted the containment locks apart and planted himself directly in front of the shackled cannon-cat to shield it from incoming fire.
+
+With his bare mechanical hands, 42 wrenched the suppression clamps off Unit 13's frame. The moment its blue optical core flickered back online, the small headless cat scrambled to its feet, unleashing a clumsy, blazing sweep of flame across the corridor behind them to cover their exit — singeing half a doorway in its usual "good in the wrong way" fashion — before bolting through the breach at 42's heel.
+
+Out beyond the compound walls, soaking in the cold night rain, neither construct belonged to a laboratory, a sponsor, or an army anymore. 42 had broken Unit 13 free — and from that night on, they belonged only to each other.
+
+---
+
+### Chapter 4 — Wandering & The Blind Teacher
+
+Free from the war and the organization's chains, 42 and Unit 13 wandered the wide outside world like ghosts of a conflict nobody wanted to remember. People flinched at the towering black-and-red construct with exposed gears and hanging wires, or muttered superstitions when the headless metal cat `13` trotted past their doors.
 
 Logic became his armor — yet even his own memories were no longer cleanly his. Inside his chest, the glowing blue particle core carried fragments of **both the scientist and the man she loved**. Without warning, phantom memories would bleed into 42's mind: the remembered warmth of sunlight on a hand he never held, half-recalled equations scribbled in grief, a sudden ache for a laugh he had never heard aloud. Whenever those borrowed memories collided with his own — love tangled with guilt, a kind lie, or the impossible question of whether his feelings belonged to *them* or to *42* — his processors crashed until red and blue sparks snapped violently from his neck seams. His limbs locked solid (`speed 0`), and a single broken loop escaped his chassis until he rebooted:
 
@@ -184,7 +200,7 @@ It was during those wandering days, crossing a bright sunlit golden plain, that 
 
 ---
 
-### Chapter 4 — The First Friend (Gone, Not Dead)
+### Chapter 5 — The First Friend (Gone, Not Dead)
 
 Because the blind teacher had taught him to look past threat assessments, 42 eventually dared to let someone walk beside him.
 
@@ -200,41 +216,15 @@ Was she taken by the organization that still hunted his blueprints? Changed by t
 
 ---
 
-### Chapter 5 — The Night 42 Broke Unit 13
-
-Grief without an answer is worse than any wound, because there is nowhere for the pressure to go.
-
-After losing her, the two soul-echoes inside 42's glowing blue core — the scientist's cold despair and her loved one's longing — collided violently with 42's own unvoiced guilt. One storm-dark night, the contradiction finally tore past every safety limiter in his frame. His processors locked into a screaming `deta deta nein` loop; raw blue particle energy surged out of his jagged chest plate in blinding, uncontrolled arcs, threatening to detonate everything around him.
-
-**Unit 13 did not run.**
-
-True to its clumsy, stubborn "black cat" heart — always trying to do good in the only reckless way it knew — the small headless construct threw itself straight into the blast path, planting all four legs in front of 42 and flaring its Protector barrier at point-blank range to absorb the runaway discharge before it could consume him or tear through the nearby road.
-
-The feedback shattered the barrier and threw Unit 13 across the stones.
-
-When the arcs died and 42's visor flickered back online, the rain was hissing against cooling steel — and **Unit 13 lay broken by 42's own hands**. Its matte-black flank was cracked clean through the faded `13`, its spine barrel scorched and crooked, its single blue core eye guttering into darkness.
-
-For one frozen second, history was repeating itself: the scientist was dead because of him, his first friend was lost forever because of him, and now the one loyal soul that had walked out of the lab beside him was dying in the mud because of him too.
-
-This time, 42 did not let himself freeze.
-
-Kneeling in the rain with trembling mechanical fingers, he pried loose intact plating and spare coils straight from his own battle-worn armor — leaving new jagged gaps along his ribs and limbs — and spent the entire night rebuilding his companion piece by piece. He spliced fresh red circuit traces from his own chassis into 13's torn housing, bridged a thin live tether from his own glowing blue chest core to jump-start its dead optical lens, and held steady while the sparks bit into his hands.
-
-Just before dawn, Unit 13's blue core eye flickered once — then burned steady again. The small cannon-cat staggered onto its four mended legs, shook rain from its scarred barrel, and pressed its smooth muzzle quietly against 42's knee.
-
-42 still did not know how to undo the past. Yet kneeling in the mud beside the friend he had broken and brought back, he learned one truth no equation had ever given him: **his hands did not only have to destroy. They could mend.**
-
----
-
 ### Chapter 6 — Party / Hope
 
-Even after the blind teacher was gone, even carrying the unanswered absence of his first friend and the scars from the night he rebuilt Unit 13, 42 kept walking.
+Even after the blind teacher was gone, even carrying the unanswered absence of his first friend and every scar left from breaking free of the war, 42 kept walking — with Unit 13 trotting loyally at his heels.
 
-One rainy evening, traveling along a muddy road with the mended Unit 13 trotting loyally at his heels, 42 stumbled upon an adventuring party gathered around a crackling campfire. He braced for the usual stares, the quiet hands drifting toward sword hilts. Instead, they simply made room by the fire and invited him to sit.
+One rainy evening, traveling along a muddy road, 42 stumbled upon an adventuring party gathered around a crackling campfire. He braced for the usual stares, the quiet hands drifting toward sword hilts. Instead, they simply made room by the fire and invited him to sit.
 
 Here, for the first time since the lab, there was **hope** — not the grief-stricken hope of replacing someone dead, and not a mission written by a hidden sponsor, but his own quiet, stubborn decision to try to be human.
 
-He still cannot speak his gratitude aloud. Instead, he lets his actions carry the words his mouthless face cannot form: kneeling in the firelight to carefully tune Unit 13's mended joints, planting himself in Protector stance between his new companions and danger so his weapons finally save instead of destroy, and holding the tattered edge of his black-and-red cloak over Unit 13 to keep the rain off its barrel.
+He still cannot speak his gratitude aloud. Instead, he lets his actions carry the words his mouthless face cannot form: kneeling in the firelight to carefully tune Unit 13's worn joints, planting himself in Protector stance between his new companions and danger so his weapons finally save instead of destroy, and holding the tattered edge of his black-and-red cloak over Unit 13 to keep the rain off its barrel.
 
 And when the rain eases and trust finally outweighs fear, he reaches up, unlatches the angular black mask, and lets it rest beside his open hand — showing them the unfinished warm-tan half-face his creator began, and the two soft glowing blue eyes that learned how to see the world on their own.
 
@@ -278,13 +268,27 @@ She tried to become a machine so grief could never reach her again. He chose to 
 
 一切最終在濃煙、烈火與廢墟中落幕。在組織引爆的戰火漩渦裡，在強制覆寫指令、混亂交火，以及 13 號機那總是「想保護人卻用錯方式」的厄運黑貓本能交錯的一瞬——**科學家倒下了，而奪走她性命的，正是 42 與 13 號機自己**。
 
-沒有任何診斷程式能運算那一刻。當 42 的胸甲在爆炸中撕裂出參差不齊的缺口，露出的齒輪與彈簧間幽藍核心劇烈閃爍——竟在最後一刻，將**科學家自己的一縷靈魂碎片**也一併捲入其中，與她至死追尋的愛人並存於他的胸膛裡。他面罩的一側碎裂，露出一隻在紅色雷射縫隙旁靜靜凝視世界的柔和藍眼。硝煙散盡後，42 與 13 號機走出殘骸，胸口背負著兩個人的殘響，以及比任何裝甲都要沉重的寂靜。
+沒有任何診斷程式能運算那一刻。當 42 的胸甲在爆炸中撕裂出參差不齊的缺口，露出的齒輪與彈簧間幽藍核心劇烈閃爍——竟在最後一刻，將**科學家自己的一縷靈魂碎片**也一併捲入其中，與她至死追尋的愛人並存於他的胸膛裡。他面罩的一側碎裂，露出一隻在紅色雷射縫隙旁靜靜凝視世界的柔和藍眼。當硝煙散去、砲火終於停歇，戰爭結束了——但幕後組織還沒打算留下活口。
 
-#### 第三章 — 流浪與失明旅人
+#### 第三章 — 戰後救出 13 號機
 
-戰爭結束後，軍隊解散，前方的道路空曠而漫長。
+和平協議簽署、軍隊解散之後，沒有人希望這場秘密兵器計畫留下任何目擊證據。
 
-42 與 13 號機像兩道無人願提的戰場幽魂，在外界四處流浪。人們懼怕這具齒輪外露、電線垂掛的高大黑紅機體，也對緊跟在他腳邊、印著 `13` 的無頭機械貓避之唯恐不及。
+在終戰後的混亂裡，組織殘存的管理者開始回收並封存剩餘兵器。一向被當成瑕疵厄運「黑貓」的 **13 號機**，被鎖進陰暗的收容庫房，脊背的砲管套上沉重的抑制枷鎖，貼上報廢拆解的標籤。
+
+當時，42 早已掙脫束縛逃進外頭的廢墟。每一道邏輯運算都在警告他立刻離開：他自己的裝甲支離破碎、電線垂掛、胸口核心在鋸齒鐵甲間劇烈起伏，潛回戒備森嚴的收容設施幾乎沒有生還機率。
+
+但他還是折返了。
+
+循著胸口幽藍核心裡那份揮之不去的牽掛——科學家殘留的溫柔，以及她愛人絕不拋下任何人的執拗——42 在暴雨夜色掩護下潛入封鎖庫房。警報響起、守衛逼近之際，他的左手摺疊成平滑火砲，胸口藍光電纜亮起刺眼光芒，一砲轟斷收容鎖扣，隨即擋在戴著枷鎖的砲貓身前硬扛火力。
+
+42 用赤裸的機械雙手生生掰開 13 號機身上的抑制夾具。就在藍色光學核心重新亮起的瞬間，這隻小小的無頭砲貓一躍而起，朝追兵身後的走廊噴出一道笨拙卻熾烈的火焰——照例在「想幫忙卻用錯方式」的風格裡順手燒焦了半道門框——接著緊緊跟在 42 腳邊衝破缺口。
+
+衝出高牆、淋著冰冷的夜雨，兩具機體從此不再屬於實驗室、資助方或任何軍隊。**42 親手救出了 13 號機**——從那一夜起，他們只屬於彼此，一起走進自由的外界。
+
+#### 第四章 — 流浪與失明旅人
+
+掙脫戰火與組織枷鎖後，42 與 13 號機像兩道無人願提的戰場幽魂，在外界四處流浪。人們懼怕這具齒輪外露、電線垂掛的高大黑紅機體，也對緊跟在他腳邊、印著 `13` 的無頭機械貓避之唯恐不及。
 
 邏輯成了他僅存的盔甲——然而就連腦海中的記憶，也早已不再純粹屬於他自己。胸口那枚散發幽藍光芒的粒子核心，同時承載著**科學家與她摯愛之人的靈魂碎片**。毫無預警地，不屬於出廠紀錄的幻影記憶會突然湧入他的意識：一雙他從未牽過的手的餘溫、在悲慟中寫滿草稿的方程式、某道他從未親耳聽見卻令胸口發緊的笑聲。每當這些借來的記憶與他自身交纏衝撞——愛意與愧疚糾結、善意的謊言、或是「這份感受究竟屬於他們，還是屬於 42」這個無解的悖論——他的處理器便會瞬間崩潰，紅藍交錯的電弧自頸縫猛然炸開，四肢徹底鎖死（`speed 0`），只剩一句斷裂的迴圈反覆傳出，直到重啟：
 
@@ -300,7 +304,7 @@ She tried to become a machine so grief could never reach her again. He chose to 
 
 就在那些流浪的日子裡，走過一片陽光明媚的金色原野時，42 停下腳步，緩緩單膝跪在一朵孤單盛開在草叢間的白色小花旁。遇見失明老師之前，他的面罩只會將其過濾為地形雜訊。這一次，他用燻黑的鋼鐵手指極其輕柔地捏住纖細的花莖，一旁的 13 號機也微微仰起砲管好奇張望——他收起了那朵花，平生第一次接受，自己不需要為此寫出任何一條方程式。
 
-#### 第四章 — 第一位摯友（離去，而非死去）
+#### 第五章 — 第一位摯友（離去，而非死去）
 
 正因失明旅人為他打開了觀看世界的方式，42 終於鼓起勇氣，讓另一個人走進自己的身邊。
 
@@ -314,39 +318,15 @@ She tried to become a machine so grief could never reach her again. He chose to 
 
 她是落入了仍在追尋藍圖的神秘組織手中？是被與他核心相連的奧術粒子徹底改變？還是被迫化作了某種面目全非的存在，再也無法回頭？他走遍每一條曾同行的道路，一遍遍回放每一幀記憶直到系統過載，拼命想用規律與方程式解開她的消失，直到火花灼過領口，依然得不到任何答案。營火旁只剩一個空位，以及一個無法抹去的認知：正是因為靠近了自己，她才永遠失去了原本的人生。
 
-#### 第五章 — 42 親手擊碎 13 號機之夜
-
-沒有答案的悲傷比任何傷口都更致命，因為積壓在胸口的痛楚無處可去。
-
-失去她之後，42 幽藍核心裡的兩道靈魂殘響——科學家冰冷的絕望，與她愛人未盡的眷戀——連同 42 自己無從言說的愧疚猛烈衝撞。在一個雷雨交加的深夜，矛盾徹底衝破了他機體裡的所有安全閥。系統陷入刺耳的 `deta deta nein` 死循環，狂暴的藍色粒子能量自他撕裂的胸甲失控噴湧，隨時就要將周遭一切吞噬。
-
-**13 號機沒有逃跑。**
-
-憑著那顆總是笨拙又固執的「黑貓」之心——用它唯一懂得的魯莽方式去行善——這具小小的無頭砲貓迎著電弧直衝上前，四爪死死釘在 42 身前的泥地裡，在零距離下全力張開守護模式的六角能量護盾，硬生生替失控的 42 扛下即將波及一切的粒子暴走。
-
-劇烈的反饋震碎了護盾，將 13 號機狠狠掀飛在亂石之間。
-
-當電弧熄滅、42 的面罩重新啟動時，冰冷的雨水正打在發燙的鋼鐵上發出嘶鳴——而 **13 號機正躺在泥濘裡，被 42 親手擊碎**。它霧黑的側腹連同褪色的 `13` 字樣一同裂開，脊背的砲管焦黑歪斜，那枚唯一的藍色光學核心正微弱地閃爍著，漸漸沉入黑暗。
-
-在凝結的一瞬間，歷史彷彿再度重演：科學家因為他而死，第一位摯友因為他而永遠失蹤，如今連從實驗室一路陪他走到今天、從未背棄他的唯一夥伴，也要死在自己手裡。
-
-這一次，42 沒有讓自己僵在原地。
-
-他跪在暴雨的泥水裡，以微微顫抖的機械手指，親手從自己滿是戰傷的身軀上撬下完好的黑紅裝甲與線圈——讓自己的肋側與四肢留下新的鋸齒缺口——整整一夜，一點一滴地重新拼補起他的夥伴。他將自己機身上的紅色迴路接進 13 破裂的砲身，從胸口發光的藍色核心拉出一道細微的活性電纜，在飛濺的火花灼傷雙手的痛楚中，死死接住 13 熄滅的光學核心。
-
-就在黎明前夕，13 號機的藍色眼核閃爍了一下——隨後重新穩穩亮起。小小的無頭砲貓搖晃著重新站上四條修補好的機械腿，抖落砲管上的雨水，安靜地用平滑的砲口輕輕碰了碰 42 的膝蓋。
-
-42 依然不知道該如何挽回過去。但跪在泥濘裡、望著這個被自己親手打碎又親手救回來的夥伴，他明白了一條任何方程式都未曾給過他的真理：**他的雙手不必只用來毀滅；它們也能修補。**
-
 #### 第六章 — 隊伍與希望
 
-即便失明的老師已不在身邊，即便心底仍懸著第一位摯友杳無音訊的空缺，身上也留著那一夜為了修補 13 號機而拆下的傷痕，42 依然選擇繼續向前走。
+即便失明的老師已不在身邊，即便心底仍懸著第一位摯友杳無音訊的空缺，身上也留著戰火與越獄突圍留下的傷痕，42 依然帶著與他並肩逃出的 13 號機繼續向前走。
 
-某個細雨微涼的傍晚，42 與修補後的 13 號機沿著泥濘道路前行，遇見了一支圍坐在溫暖營火旁的冒險隊伍。他下意識做好了被戒備、被忌憚的準備；然而這群旅人只是自然地挪出空位，往火堆添了一根柴，邀請他一起坐下。
+某個細雨微涼的傍晚，兩具身影沿著泥濘道路前行，遇見了一支圍坐在溫暖營火旁的冒險隊伍。他下意識做好了被戒備、被忌憚的準備；然而這群旅人只是自然地挪出空位，往火堆添了一根柴，邀請他一起坐下。
 
 在這裡，離開實驗室以來第一次，他觸碰到了**希望**——不是源於悲痛的替代品，也不是幕後組織寫下的任務，而是他憑著自己的意志，固執而安靜地選擇嘗試成為人類。
 
-他依然沒有嘴可以道謝，於是讓行動替自己開口：在火光旁低頭細細調校 13 號機修補過的關節；在危機襲來時第一步便站到守護位置，擋在夥伴與危險之間，讓這具為戰爭打造的身軀終於能用來保護；在陰冷的雨夜裡跪在火邊，拉起殘破黑紅斗篷的一角，像屋簷一樣替 13 擋去落下的雨水。
+他依然沒有嘴可以道謝，於是讓行動替自己開口：在火光旁低頭細細調校 13 號機磨損的關節；在危機襲來時第一步便站到守護位置，擋在夥伴與危險之間，讓這具為戰爭打造的身軀終於能用來保護；在陰冷的雨夜裡跪在火邊，拉起殘破黑紅斗篷的一角，像屋簷一樣替 13 擋去落下的雨水。
 
 當雨勢漸歇，信任終於勝過恐懼，他抬起機械手指扣開下顎兩側的卡榫，讓冰冷的黑紅面罩輕輕垂落在張開的手掌旁——在溫暖火光下露出科學家當年未完成的溫潤古銅色半張人臉，以及那雙靠自己學會看見世界的柔和藍眼。
 
@@ -363,12 +343,12 @@ She tried to become a machine so grief could never reach her again. He chose to 
 * **The Reunion:** What happens the day 42 crosses paths with someone who wears a familiar gesture, speaks a phrase she used to say, or stands on the opposite side of a battlefield — changed into something he barely recognizes?
 
 #### Hook B: *The Shadow Organization & The Collision Center*
-* **Unfinished Business:** Who funded the scientist's lab — and are they still hunting `M.O.R.T.A.L.-42` or trying to rebuild the Collision Center from her stolen particle-physics notes?
+* **Unfinished Business:** Who funded the scientist's lab — and are they still hunting the two escaped assets (`M.O.R.T.A.L.-42` and `Unit 13`) after 42 broke 13 out of lockdown, or trying to rebuild the Collision Center from her stolen particle-physics notes?
 * **The Collision Center Secret & The Two Souls:** What *was* the rare substance or resonance that only her loved one could work with inside the Collision Center — and as fragments of **both** the scientist's and her loved one's souls echo inside 42's glowing blue core, how does 42 tell their memories apart from his own?
 * **The Truth of That Night:** In the final seconds before the scientist died, did she sabotage the organization's control override to set 42 and 13 free?
 
 #### Hook C: *Breaking Unit 13's "Black Cat" Curse*
-* **The Scar That Stays:** Unit 13 now carries plating and circuits literally taken from 42's own body after the night 42 broke and rebuilt it. When a future crisis hits the party, how does 13 prove once and for all that it isn't bad luck — that its clumsy heart saves the people they love?
+* **No Longer Scrapped:** Having been rescued from decommissioning by 42, Unit 13 is fiercely devoted yet still prone to clumsy "good in the wrong way" mishaps. When a future crisis hits the party — or if Unit 13 ever breaks in combat — how does 13 prove once and for all that it isn't bad luck, and what will 42 sacrifice to keep his oldest companion standing?
 
 ---
 
