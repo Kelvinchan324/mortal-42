@@ -137,9 +137,11 @@ She was too buried in loss to look closely at what their specifications were rea
 
 Night after night, when the sponsors' inspectors were gone and the lab fell dark, the scientist worked alone beside the silent frame on the gantry. Unable to bear the silence, she talked to 42 while calibrating his core — whispering stories about the man she loved, about the sunlight they used to walk in, about the gentler world they had tried to invent. She thought she was speaking to metal and wire. She never realized that **because of the loved one's death — because a piece of his soul now spun inside the glowing blue gears of 42's chest core — 42 could feel**. At first, those quiet surges of longing and warmth were sparked purely by that lost soul echoing inside him; listening to her voice in the dark, 42 felt them wake up and grow into something unmistakably human.
 
-And so the two of them began moving in exact opposite directions.
+And so the two of them began crossing paths in exact opposite directions.
 
-Each passing month of sorrow made the scientist colder, sharper, more detached. To survive the pain of loving and losing, she stripped away her own warmth piece by piece — throwing herself entirely into equations, steel, and silence, wishing she could become **more and more robotic** so nothing could hurt her again. Meanwhile, the construct she was building out of black armor and crimson circuits quietly absorbed every story she abandoned, growing **more and more human** in the dark — though he was never given a mouth to tell her so.
+Grief had taught the scientist a single, bitter lesson: **to be human was to break**. Every time her chest ached, she envied the clean, unfeeling silence of the machines on her workbenches. Slowly, deliberately, she began trying to become **more and more robot-like** herself — pruning away softness, hesitation, tears, and warmth as if they were design flaws to be engineered out. She traded laughter for schedules, names for serial numbers, comfort for sterile equations. She stopped letting herself mourn; she worked with mechanical rhythm, spoke in flat clinical cadence, and wished with everything left in her that she could strip emotion out of her own mind entirely — to become pure logic, pure steel, untouched by love and immune to loss.
+
+Meanwhile, the construct she was assembling out of black armor and crimson circuits was moving in the exact opposite direction. Every fragile story she let slip in the dark — every piece of humanity she was trying to cut away from herself — took root inside 42's glowing blue core. As the woman worked tirelessly to empty herself into a machine, the machine quietly learned how to feel like a human — though he was never given a mouth to tell her so.
 
 ---
 
@@ -149,7 +151,7 @@ When the organization finally came to collect what they had paid for, the mask d
 
 The blueprints she had signed had never been meant to heal anyone. War erupted, and the organization activated their hidden directives, pulling **M.O.R.T.A.L.-42** and the "failed" **Unit 13** out of the lab and into active combat. His unfinished human face was sealed behind an angular black-and-red tactical visor; his frame was deployed as living artillery. When enemies closed in, his left hand folded into a plain smooth barrel, tethered by a glowing blue cable pulled straight from his chest core — firing raw, unnamed emotion as blinding blue energy because he had no mouth to scream.
 
-When the scientist finally uncovered the true purpose of the organization's project — and saw what was being done to the vessel she had shaped after the man she loved — she tried to stop it.
+When the scientist finally uncovered the true purpose of the organization's project — and saw what was being done to the vessel she had shaped after the man she loved — the cold, robot-like shell she had spent months building around her own heart shattered all at once. For the first time since the Collision Center, she acted out of raw, uncalculated love — and tried to stop it.
 
 It ended in smoke, fire, and ruin. Caught in the middle of the war the organization had engineered, in a catastrophic clash of override protocols, crossfire, and Unit 13's tragic "black cat" instinct to protect in the wrong way at the worst possible moment, **the scientist was killed — and her death was caused by 42 and Unit 13 themselves**.
 
@@ -187,7 +189,7 @@ He still cannot speak his gratitude aloud. Instead, he lets his actions carry th
 
 And when the rain eases and trust finally outweighs fear, he reaches up, unlatches the angular black mask, and lets it rest beside his open hand — showing them the unfinished warm-tan half-face his creator began, and the two soft glowing blue eyes that learned how to see the world on their own.
 
-She became colder to escape her grief. He chose to keep feeling anyway.
+She tried to become a machine so grief could never reach her again. He chose to stay human — and to keep feeling anyway.
 
 ---
 
