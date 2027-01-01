@@ -14,7 +14,7 @@ The organization's hidden agenda triggers war, pulling 42 and Unit 13 into battl
 
 ## Chapter 3 — Wandering & The Blind Teacher
 
-After the war ends, 42 and Unit 13 wander the outside world. The dual soul-fragments in 42's glowing blue core bleed phantom memories and conflicting emotions into his mind — blurring what belongs to *them* and what belongs to *42* — while grief and paradoxes trigger his short-circuit (`deta deta nein`). Along the road, he meets **a blind person** who cannot see his frightening combat chassis or unfinished face, and who teaches 42 how to truly *see* the world for himself — leading him to notice and keep a small white flower without knowing why.
+After the war ends, 42 and Unit 13 wander the outside world. The dual soul-fragments in 42's glowing blue core bleed phantom memories and conflicting emotions into his mind — blurring what belongs to *them* and what belongs to *42* — while grief and paradoxes trigger his short-circuit (`deta deta nein`). Along the road, he meets **a blind person** who cannot see his frightening combat chassis or unfinished face, and who teaches 42 how to truly *see* the world for himself — leaving him with the words he still carries (*"Seeing is believing, but sometimes the most real things in the world are the things we can't see."*) and leading him to notice and keep a small white flower without knowing why.
 
 ## Chapter 4 — Party / Hope
 

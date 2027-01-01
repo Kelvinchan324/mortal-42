@@ -171,7 +171,9 @@ Logic became his armor — yet even his own memories were no longer cleanly his.
 
 Everything changed when he met **a blind traveler** out beyond the scarred battlefields.
 
-Because the blind person could not see his terrifying black-and-red silhouette, his broken red targeting visor, or the unsettling half-human face beneath his mask, they never feared him — and never reduced him to a weapon. Instead, day by day along the quiet roads, this blind teacher taught 42 **how to truly see the world**. Not through rangefinders, threat assessments, or particle equations, but through the warmth of afternoon sun on metal plates, the cadence of wind through tall grass, the patience of listening without trying to solve everything, and the quiet beauty of fragile things that serve no tactical purpose at all.
+Because the blind person could not see his terrifying black-and-red silhouette, his broken red targeting visor, or the unsettling half-human face beneath his mask, they never feared him — and never reduced him to a weapon. Instead, day by day along the quiet roads, this blind teacher taught 42 **how to truly see the world**. Not through rangefinders, threat assessments, or particle equations, but through the warmth of afternoon sun on metal plates, the cadence of wind through tall grass, the patience of listening without trying to solve everything, and the quiet beauty of fragile things that serve no tactical purpose at all. Before they parted ways, the blind teacher left 42 with one quiet truth that stayed etched in his memory long after his combat logs faded:
+
+> *"Seeing is believing, but sometimes the most real things in the world are the things we can't see."*
 
 It was during those wandering days, crossing a bright sunlit golden plain, that 42 knelt down beside a single tiny white wildflower growing alone in the grass. Before meeting his blind teacher, his visor would have filtered it out as terrain clutter. Now, he pinched the stem carefully between two blackened steel fingers while Unit 13 tilted its barrel upward to look — and kept the flower, without fully knowing why.
 
