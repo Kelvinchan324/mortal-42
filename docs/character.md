@@ -67,7 +67,10 @@ cannot say it, so he builds something that stands between his people and danger.
 - **Heart:** chest armour at the heart position is battle-broken with jagged
   torn edges — not a perfect circle window — revealing a glowing blue
   mechanical core with gears and a spring, circuit lines radiating out to
-  power the body. A machine core, not a real heart. No crystal core.
+  power the body. A machine core, not a real heart. No crystal core. In lore,
+  the glowing blue particle energy holds bound soul-fragments of both the
+  scientist's loved one (the original spark that first allowed 42 to feel) and
+  the scientist herself, bleeding echoes into 42's memories and emotions.
 - **Marking:** small faded stencilled `42`, hard to see. The number was given
   by his makers; he does not display it.
 
