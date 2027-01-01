@@ -65,9 +65,9 @@ The creative and engineering home for everything around **42** and his companion
 
 | Path | Role |
 | :--- | :--- |
-| [`docs/character-bible.md`](docs/character-bible.md) | **Complete Character Bible** — settled visual canon, polished Chapters 1–4 prose, open Chapter 5 prompts, D&D 5e sheet template & homebrew rules |
+| [`docs/character-bible.md`](docs/character-bible.md) | **Complete Character Bible** — settled visual canon, polished 6-chapter prose backstory, campaign hooks, D&D 5e sheet template & homebrew rules |
 | [`docs/character.md`](docs/character.md) | Concise reference notes: concept, appearance, weapons, and homebrew *Overthink Short-Circuit* mechanic |
-| [`docs/story.md`](docs/story.md) | Background story arc: **The Birth → War & The Scientist's Death → Wandering & The Blind Teacher → Party / Hope** |
+| [`docs/story.md`](docs/story.md) | Background story arc: **The Birth → War → Wandering → The First Friend → Breaking 13 → Party / Hope** |
 | [`docs/design-rules.md`](docs/design-rules.md) | Settled visual canon — strict palette, anatomy, weapon, and text rules |
 | [`docs/app-ideas.md`](docs/app-ideas.md) | Software, interactive web app, desktop pet, and game directions |
 | [`data/character.json`](data/character.json) | Pretty-printed, machine-readable character data for apps & animations |
@@ -81,7 +81,7 @@ The creative and engineering home for everything around **42** and his companion
 ## Project Status
 
 - **Character & Visual Bible:** Complete ([`docs/character-bible.md`](docs/character-bible.md) + 7 *Vox Machina*-style reference sheets)
-- **Story:** Chapters 1–4 written in full prose inside [`docs/character-bible.md`](docs/character-bible.md); Chapter 5 prompts open (*shadow organization returns*, *first friend*, or *Unit 13 breaks*)
+- **Story:** Full 6-chapter backstory prose complete in [`docs/character-bible.md`](docs/character-bible.md); campaign mysteries open (*what became of his first friend*, *the shadow organization*, *Collision Center secret*)
 - **Animations:** Pre-production pack staged in [`animations/`](animations/) (expressions, key poses, 2D VFX guide, color script & cited *Vox Machina* FX references)
 - **Interactive App / Showcase:** Direction under selection (see [`docs/app-ideas.md`](docs/app-ideas.md))
 - **3D Model / Figure:** Planned in `design/`

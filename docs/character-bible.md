@@ -21,12 +21,14 @@
    - [Weapons & Arcane Firearms](#weapons--arcane-firearms)
    - [Unit 13 — Eldritch Cannon Companion](#unit-13--eldritch-cannon-companion)
    - [Animation, Expressions & 2D VFX Canon](#animation-expressions--2d-vfx-canon)
-3. [Backstory — *The Birth → War → Wandering → Hope*](#3-backstory--the-birth--war--wandering--hope)
+3. [Backstory — *The Birth → War → Wandering → Loss → Breaking 13 → Hope*](#3-backstory--the-birth--war--wandering--loss--breaking-13--hope)
    - [Chapter 1 — The Birth](#chapter-1--the-birth)
    - [Chapter 2 — War & The Death of the Scientist](#chapter-2--war--the-death-of-the-scientist)
    - [Chapter 3 — Wandering & The Blind Teacher](#chapter-3--wandering--the-blind-teacher)
-   - [Chapter 4 — Party / Hope](#chapter-4--party--hope)
-   - [Open Next Chapter — Brainstorming Prompts](#open-next-chapter--brainstorming-prompts)
+   - [Chapter 4 — The First Friend (Gone, Not Dead)](#chapter-4--the-first-friend-gone-not-dead)
+   - [Chapter 5 — The Night 42 Broke Unit 13](#chapter-5--the-night-42-broke-unit-13)
+   - [Chapter 6 — Party / Hope](#chapter-6--party--hope)
+   - [Open Mysteries & Campaign Hooks](#open-mysteries--campaign-hooks)
 4. [D&D 5e Character Sheet & Stat-Block Template](#4-dd-5e-character-sheet--stat-block-template)
    - [Core Identity & Ability Scores](#core-identity--ability-scores)
    - [Combat, Saves & Proficiencies](#combat-saves--proficiencies)
@@ -119,7 +121,7 @@ Pre-production sheets for 2D/3D animation, companion UI states, and desktop-pet 
 
 ---
 
-## 3. Backstory — *The Birth → War → Wandering → Hope*
+## 3. Backstory — *The Birth → War → Wandering → Loss → Breaking 13 → Hope*
 
 ### Chapter 1 — The Birth
 
@@ -181,15 +183,57 @@ It was during those wandering days, crossing a bright sunlit golden plain, that 
 
 ---
 
-### Chapter 4 — Party / Hope
+### Chapter 4 — The First Friend (Gone, Not Dead)
 
-Even after the blind teacher was no longer walking beside him, that new way of seeing remained.
+Because the blind teacher had taught him to look past threat assessments, 42 eventually dared to let someone walk beside him.
 
-One rainy evening, traveling along a muddy road with Unit 13 at his heels, 42 stumbled upon an adventuring party gathered around a crackling campfire. He braced for the usual stares, the quiet hands drifting toward sword hilts. Instead, they simply made room by the fire and invited him to sit.
+She became his **first real friend** — and over quiet miles, shared fires, and unspoken evenings, something achingly **close to a lover**. She did not treat his silence as coldness or his black-and-red frame as a weapon. When his glowing blue eyes lingered too long on ordinary things, she stayed patient; when the borrowed memories inside his chest confused him, she anchored him in the present. For a brief season, 42 wondered if the phantom warmth inside his blue core was finally becoming his own.
+
+Then, **because of him**, she was gone.
+
+This time there was no body in the ashes, no grave to kneel beside, no clean final breath to log and mourn. Whatever chain of events his presence set in motion — the shadow of his past catching up, the unstable particle-soul energy inside him, or a choice he made trying to protect her in the wrong way — tore her out of his life forever. She did not die. She simply vanished beyond his reach.
+
+Worst of all, **42 never learned the reason why — nor what she had become**.
+
+Was she taken by the organization that still hunted his blueprints? Changed by the arcane particle forces bound to his core? Forced to become someone — or something — unrecognizable so she could never return? He searched every road, ran every sequence of memory back to its breaking point, tried to solve her disappearance with patterns and equations until sparks burned across his collar. None of it returned an answer. Only an empty space beside the fire, and the certainty that his closeness had cost her the life she used to have.
+
+---
+
+### Chapter 5 — The Night 42 Broke Unit 13
+
+Grief without an answer is worse than any wound, because there is nowhere for the pressure to go.
+
+After losing her, the two soul-echoes inside 42's glowing blue core — the scientist's cold despair and her loved one's longing — collided violently with 42's own unvoiced guilt. One storm-dark night, the contradiction finally tore past every safety limiter in his frame. His processors locked into a screaming `deta deta nein` loop; raw blue particle energy surged out of his jagged chest plate in blinding, uncontrolled arcs, threatening to detonate everything around him.
+
+**Unit 13 did not run.**
+
+True to its clumsy, stubborn "black cat" heart — always trying to do good in the only reckless way it knew — the small headless construct threw itself straight into the blast path, planting all four legs in front of 42 and flaring its Protector barrier at point-blank range to absorb the runaway discharge before it could consume him or tear through the nearby road.
+
+The feedback shattered the barrier and threw Unit 13 across the stones.
+
+When the arcs died and 42's visor flickered back online, the rain was hissing against cooling steel — and **Unit 13 lay broken by 42's own hands**. Its matte-black flank was cracked clean through the faded `13`, its spine barrel scorched and crooked, its single blue core eye guttering into darkness.
+
+For one frozen second, history was repeating itself: the scientist was dead because of him, his first friend was lost forever because of him, and now the one loyal soul that had walked out of the lab beside him was dying in the mud because of him too.
+
+This time, 42 did not let himself freeze.
+
+Kneeling in the rain with trembling mechanical fingers, he pried loose intact plating and spare coils straight from his own battle-worn armor — leaving new jagged gaps along his ribs and limbs — and spent the entire night rebuilding his companion piece by piece. He spliced fresh red circuit traces from his own chassis into 13's torn housing, bridged a thin live tether from his own glowing blue chest core to jump-start its dead optical lens, and held steady while the sparks bit into his hands.
+
+Just before dawn, Unit 13's blue core eye flickered once — then burned steady again. The small cannon-cat staggered onto its four mended legs, shook rain from its scarred barrel, and pressed its smooth muzzle quietly against 42's knee.
+
+42 still did not know how to undo the past. Yet kneeling in the mud beside the friend he had broken and brought back, he learned one truth no equation had ever given him: **his hands did not only have to destroy. They could mend.**
+
+---
+
+### Chapter 6 — Party / Hope
+
+Even after the blind teacher was gone, even carrying the unanswered absence of his first friend and the scars from the night he rebuilt Unit 13, 42 kept walking.
+
+One rainy evening, traveling along a muddy road with the mended Unit 13 trotting loyally at his heels, 42 stumbled upon an adventuring party gathered around a crackling campfire. He braced for the usual stares, the quiet hands drifting toward sword hilts. Instead, they simply made room by the fire and invited him to sit.
 
 Here, for the first time since the lab, there was **hope** — not the grief-stricken hope of replacing someone dead, and not a mission written by a hidden sponsor, but his own quiet, stubborn decision to try to be human.
 
-He still cannot speak his gratitude aloud. Instead, he lets his actions carry the words his mouthless face cannot form: kneeling in the firelight to carefully repair Unit 13's worn joints, planting himself in Protector stance between his new companions and danger so his weapons finally save instead of destroy, and holding the tattered edge of his black-and-red cloak over Unit 13 to keep the rain off its barrel.
+He still cannot speak his gratitude aloud. Instead, he lets his actions carry the words his mouthless face cannot form: kneeling in the firelight to carefully tune Unit 13's mended joints, planting himself in Protector stance between his new companions and danger so his weapons finally save instead of destroy, and holding the tattered edge of his black-and-red cloak over Unit 13 to keep the rain off its barrel.
 
 And when the rain eases and trust finally outweighs fear, he reaches up, unlatches the angular black mask, and lets it rest beside his open hand — showing them the unfinished warm-tan half-face his creator began, and the two soft glowing blue eyes that learned how to see the world on their own.
 
@@ -197,24 +241,21 @@ She tried to become a machine so grief could never reach her again. He chose to 
 
 ---
 
-### Open Next Chapter — Brainstorming Prompts
+### Open Mysteries & Campaign Hooks
 
-> *Reserved for Chapter 5 — choose one (or weave several together!) as your campaign or story unfolds:*
+> *Unresolved threads left deliberately open for you and your DM to weave into live campaign sessions:*
 
-#### Path A: *The Shadow Organization Returns*
-* **Unfinished Business:** Who was behind the organization that secretly funded the scientist's lab — and are they still hunting `M.O.R.T.A.L.-42` (or trying to rebuild the Collision Center from her stolen particle-physics notes)?
-* **The Collision Center Secret & The Two Souls:** What *was* the rare substance or resonance that only her loved one could work with inside the Collision Center — and as fragments of **both** the scientist's and her loved one's souls echo inside 42's glowing blue core, how does 42 tell their memories apart from his own? Will he eventually make peace with them, or forge a soul that is unmistakably his own?
-* **The Truth of That Night:** What really happened in the final seconds before the scientist died — did she sabotage the organization's control override to set 42 and 13 free, knowing it would cost her life?
-* **Reclaiming Her Legacy:** How could 42 use her arcane particle-physics discoveries to build something that genuinely helps the world, fulfilling the dream she and her loved one started with?
+#### Hook A: *What Became of His First Friend?*
+* **Alive, Not Gone:** Because she did not die — only vanished forever because of him — she is still out there in the world. What actually happened to her? Did she join or get captured by the shadow organization, transform into something arcane/part-construct, or erase her own trail to protect him?
+* **The Reunion:** What happens the day 42 crosses paths with someone who wears a familiar gesture, speaks a phrase she used to say, or stands on the opposite side of a battlefield — changed into something he barely recognizes?
 
-#### Path B: *The First Time He Truly Makes a Friend*
-* **Echoes of the Blind Teacher:** What ordinary, gentle moment with a party member reminds 42 of how the blind teacher taught him to see?
-* **The `deta deta nein` Moment:** What kind lie or messy human contradiction triggers a short-circuit right in front of the party — and how do they stay beside him instead of leaving?
-* **The Gesture Without Words:** Since 42 has no mouth to say *"you are my friend,"* what does he build, mend, or gift them?
+#### Hook B: *The Shadow Organization & The Collision Center*
+* **Unfinished Business:** Who funded the scientist's lab — and are they still hunting `M.O.R.T.A.L.-42` or trying to rebuild the Collision Center from her stolen particle-physics notes?
+* **The Collision Center Secret & The Two Souls:** What *was* the rare substance or resonance that only her loved one could work with inside the Collision Center — and as fragments of **both** the scientist's and her loved one's souls echo inside 42's glowing blue core, how does 42 tell their memories apart from his own?
+* **The Truth of That Night:** In the final seconds before the scientist died, did she sabotage the organization's control override to set 42 and 13 free?
 
-#### Path C: *Unit 13 Breaks — And How 42 Saves It*
-* **Breaking the "Black Cat" Curse:** Unit 13 has always been seen as unlucky and "good in the wrong way" — what crisis lets 13 finally save someone cleanly, even at the cost of shattering its own frame?
-* **Never Again:** After losing the scientist, how does 42 react when 13's blue core eye flickers out — and what piece of himself does he sacrifice to bring his oldest companion back online?
+#### Hook C: *Breaking Unit 13's "Black Cat" Curse*
+* **The Scar That Stays:** Unit 13 now carries plating and circuits literally taken from 42's own body after the night 42 broke and rebuilt it. When a future crisis hits the party, how does 13 prove once and for all that it isn't bad luck — that its clumsy heart saves the people they love?
 
 ---
 
